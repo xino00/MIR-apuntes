@@ -1,7 +1,7 @@
 ---
 aliases: [Metformina, Dianben, Glucophage, Biguanida]
 tags: [farmaco, endocrino, diabetes]
-fuente: "Ficha técnica CIMA AEMPS + ADA Standards of Care 2026 + Manual 12 Octubre + UKPDS 34"
+fuente: "Ficha técnica CIMA AEMPS + ADA Standards of Care 2026 + Manual 12 Octubre + UKPDS 34 + EXTRIP 2015 (Calello, Crit Care Med)"
 last_fact_checked: 2026-04-23
 ---
 # Metformina
@@ -84,10 +84,37 @@ Mecanismo multimodal con **baja disponibilidad de receptor único conocido**:
 
 ### Acidosis láctica por metformina (MALA) — rara pero grave
 
-- **Incidencia:** ~3-10 casos / 100.000 pacientes-año (muy baja, pero mortalidad 30-50 % si se produce).
-- **Factores de riesgo:** TFGe < 30, sepsis, shock, hipoperfusión, hipoxia, insuficiencia hepática grave, alcoholismo.
-- **Clínica:** náuseas, vómitos, dolor abdominal, taquipnea, hipotensión, acidosis metabólica con **anión GAP elevado + lactato > 5 mmol/L**.
-- **Manejo:** suspender metformina + soporte hemodinámico + **hemodiálisis** (la metformina es dializable).
+- **Incidencia:** < 10 casos / 100.000 pacientes-año (ficha técnica: «muy rara», < 1/10.000). **Mortalidad alta:** ~30 % en la intoxicación por metformina (EXTRIP); cerca del 50 % en MALA (DeFronzo).
+- **Cómo se produce:** casi siempre hacen falta dos cosas: **acumulación de metformina** (deterioro agudo de la función renal) **+ un segundo insulto** que aumenta la producción o reduce el aclaramiento de lactato (sepsis, hipoperfusión, cirrosis) (DeFronzo).
+- **Factores de riesgo (FT §4.4):** empeoramiento agudo de la función renal, enfermedad cardiorrespiratoria, sepsis, cualquier proceso con hipoxia, alcohol en exceso, insuficiencia hepática, diabetes mal controlada, cetosis, ayuno prolongado; fármacos que alteran la función renal (AINE, IECA/ARA-II, diuréticos de asa) o que causan acidosis láctica.
+- **Clínica (FT §4.4):** disnea acidótica, dolor abdominal, calambres musculares, astenia e hipotermia → coma. En la intoxicación aguda son frecuentes la **↓ del nivel de conciencia** y la **hipotensión**; algunos llegan asintomáticos y se deterioran rápido (EXTRIP).
+- **Diagnóstico (FT §4.4):** **pH < 7,35 + lactato > 5 mmol/L + anión GAP elevado** (y ↑ del cociente lactato/piruvato).
+
+#### Manejo
+
+- **Tratamiento estándar:** suspender la metformina + soporte hemodinámico/respiratorio + bicarbonato (EXTRIP lo incluye en el tratamiento estándar; pauta en [[Trastornos Ácido-Base - 2. Acidosis Metabólica]]).
+- **Depuración extracorpórea:** la hemodiálisis es el método más eficaz para eliminar el lactato y la metformina (FT §4.9); la metformina es **moderadamente dializable** (EXTRIP). Ante sospecha de MALA grave o ingesta masiva, **contactar pronto con un centro con diálisis**.
+
+**Criterios EXTRIP (Calello 2015, tabla 8)**
+
+| | Criterio | Grado |
+|---|---|---|
+| **Recomendada** (basta uno) | Lactato **> 20 mmol/L** | 1D |
+| | pH **≤ 7,0** | 1D |
+| | Fracaso del tratamiento estándar (soporte, bicarbonato…) | 1D |
+| **Sugerida** | Lactato **15–20 mmol/L** | 2D |
+| | pH **7,0–7,1** | 2D |
+| **Bajan el umbral** (dializar antes) | Función renal alterada | 1D |
+| | Shock | 1D |
+| | ↓ nivel de conciencia | 2D |
+| | Insuficiencia hepática | 2D |
+| **Suspender cuando** | Lactato **< 3 mmol/L y** pH **> 7,35** | 1D |
+
+- **Modalidad:** de entrada, **hemodiálisis intermitente con tampón bicarbonato** (1D); TCRR si no hay hemodiálisis disponible (2D). En sesiones posteriores, hemodiálisis o TCRR (1D).
+- 🔑 **Rebote:** la metformina se redistribuye tras la diálisis y la acidosis puede reaparecer; se han descrito muertes por parar demasiado pronto. Gasometrías seriadas tras la sesión y mantener el catéter hasta descartar recaída.
+- Los **niveles de metformina no se usan** como criterio para iniciar ni para suspender (EXTRIP no fija umbral).
+
+> **Fuentes MALA:** Ficha técnica Dianben 850 mg (CIMA/AEMPS, nº reg. 55211, §4.4, §4.8 y §4.9) · Calello DP et al. Extracorporeal treatment for metformin poisoning: EXTRIP. *Crit Care Med* 2015;43(8):1716-30 ([doi:10.1097/CCM.0000000000001002](https://doi.org/10.1097/CCM.0000000000001002)) · DeFronzo R et al. Metformin-associated lactic acidosis. *Metabolism* 2016;65(2):20-9 ([doi:10.1016/j.metabol.2015.10.014](https://doi.org/10.1016/j.metabol.2015.10.014)).
 
 ### Déficit de vitamina B12
 
@@ -136,6 +163,7 @@ Mecanismo multimodal con **baja disponibilidad de receptor único conocido**:
 - [[Síndrome Cardiovascular-Renal-Metabólico]]
 - [[ERC - Fármacos Modificadores de la Enfermedad]]
 - [[Cetoacidosis Diabética (CAD)]] — suspender en episodios agudos
+- [[Trastornos Ácido-Base - 2. Acidosis Metabólica]] — MALA como acidosis láctica tipo B
 - [[Hiperglucemia Simple]]
 - [[MOC - FARMACOS]]
 - [[MOC - ENDOCRINO]]

@@ -20,7 +20,7 @@ Acumulación de ácidos "no medidos" en bioquímica. El cloruro es normal porque
 |---|---|---|
 | **G** | **G**licoles (Etilenglicol, Propilenglicol) | Gap Osmolar > 10 |
 | **O** | **O**xoprolina | Intoxicación masiva crónica por paracetamol |
-| **L** | **L**-Lactato | Tipo A: hipoperfusión celular / [[Shock]] · Tipo B: fallo hepático, metformina, tóxicos |
+| **L** | **L**-Lactato | Tipo A: hipoperfusión celular / [[Shock]] · Tipo B: fallo hepático, [[Metformina|metformina]] (MALA), tóxicos |
 | **D** | **D**-Lactato | Síndrome de intestino corto bacteriano |
 | **M** | **M**etanol | Ceguera + Gap Osmolar |
 | **A** | **A**spirina (Salicilatos) | Característica: Acidosis metabólica + Alcalosis respiratoria central simultáneas |
