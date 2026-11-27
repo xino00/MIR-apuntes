@@ -227,5 +227,5 @@ flowchart TD
 - [[Prevención Primaria de ASCVD]] — algoritmo §4.2.3.7.
 - [[Prevención Secundaria de ASCVD]] — diana LDL-C <55 + ApoB <55 + LP(a) prioriza PCSK9 mAb.
 - [[Síntomas Musculares por Estatinas (SAMS)]] — algoritmo de intolerancia.
-- [[Pancreatitis aguda]] — manejo de pancreatitis hipertrigliceridémica.
+- [[Pancreatitis Aguda]] — manejo de pancreatitis hipertrigliceridémica.
 - [[MOC - CARDIOLOGIA]]
