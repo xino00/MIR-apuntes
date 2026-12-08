@@ -39,7 +39,7 @@ Preguntar por el tiempo de evolución, cirugía reciente, y toma de medicación 
 1. Abordar la etiología si es posible: desimpactación de fecaloma / retirada de medicación
 2. Eco vesical: >400-500 cc implica RAO
 3. Sondaje vesical:
-   - Evacuar 200 cc → Pinzar la SV 20-30 min (para evitar hematuria ex vacuo)
+   - Evacuar 200 cc → Pinzar la SV 20-30 min (para evitar hematuria ex vacuo) esto no tiene evidencia
    - Reabrir de forma intermitente hasta vaciado vesical
    - Mantener salida de orina a bolsa directamente
 

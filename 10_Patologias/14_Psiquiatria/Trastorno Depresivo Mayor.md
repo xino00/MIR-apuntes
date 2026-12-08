@@ -149,7 +149,7 @@ Se centra en el abordaje sintomático: **ansiedad, insomnio y agitación**.
 > - Temblores, cefalea, mialgia, hiperhidrosis
 >
 > **Mayor riesgo** en tratamientos a largo plazo y con altas dosis. Se recomienda siempre realizar una **retirada progresiva**.
-
+![[PXL_20261202_111126834 1.jpg]]
 ---
 
 ## Véase también

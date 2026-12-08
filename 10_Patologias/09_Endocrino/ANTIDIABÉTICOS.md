@@ -1,0 +1,3 @@
+aGLP1--> no poner con iDPP4, intolerancia digestiva los paciente acaban acostumbrandose. Escalar despacio y prolongar...
+iSLGT2
+
