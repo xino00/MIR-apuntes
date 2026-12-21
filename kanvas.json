@@ -1,0 +1,465 @@
+{
+  "kanvas": 1,
+  "title": "MIR",
+  "groups": [
+    {
+      "id": "FC",
+      "name": "Fact-Checks y Guias"
+    },
+    {
+      "id": "GRD",
+      "name": "Guardias y MUST"
+    },
+    {
+      "id": "FRM",
+      "name": "Farmacos y CIMA"
+    },
+    {
+      "id": "BIB",
+      "name": "Biblioteca"
+    },
+    {
+      "id": "EST",
+      "name": "Estructura y Quartz"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "BIB-01",
+      "title": "Renombrar ehag098.pdf y actualizar 00_INDEX.md (FNT-02, FNT-03)",
+      "state": "proposed",
+      "group": "BIB",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Renombrar `ehag098.pdf` a `ESC-ERA 2026 - ECV y ERC.pdf` y reubicarlo; corregir en `Libros y referencias/00_INDEX.md` la carpeta `03_Nefrologia_Urologia/`, la ubicación real de `ATS 2025`, duplicados ESC IC e indexar los 15+ bloques nuevos en disco (ORL 2026, EAU 2026, KDIGO 2026 AKI, CKM 2026, UpToDate C. difficile, Fife vértigo, NEJM síncope).\n**Hecho cuando:** `00_INDEX.md` refleja con exactitud los 444 archivos reales en disco sin rutas obsoletas.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/03_Fuentes_y_FactCheck.md`"
+    },
+    {
+      "id": "BIB-02",
+      "title": "Revisar y recuperar los 8 PDFs ausentes de 00_INDEX.md (FNT-01)",
+      "state": "proposed",
+      "group": "BIB",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Localizar en copias locales/LFS o documentar el estado de los 8 archivos listados en `00_INDEX.md` ausentes en disco: `Manual 12 Octubre 2022.pdf` (50 enlaces), `ESC 2024 - PAD y Aorta.pdf`, `GOLD 2026.pdf`, `Mandell...pdf`, `Manual Cefaleas 2026.pdf`, `Atencion de la Hematuria.doc`, `Atencion RAO Urgencias.doc` y `CODIGO SEPSIS.docx`.\n**Hecho cuando:** cada uno de los 8 archivos está recuperado en disco o marcado explícitamente como ausente/sustituido en `00_INDEX.md`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/03_Fuentes_y_FactCheck.md`"
+    },
+    {
+      "id": "EST-01",
+      "title": "Excluir Kanvas en Quartz (deploy.yml y quartz.config.ts) y verificar Git",
+      "state": "proposed",
+      "group": "EST",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Garantizar que `kanvas.json`, `AGENTS.md`, `.agents/` y `.claude/` queden excluidos en `--exclude` de `.github/workflows/deploy.yml` y en `ignorePatterns` de `.github/quartz.config.ts` antes de la próxima sincronización con `xino00/MIR-apuntes`, y revisar la ausencia de `.git` en `OneDrive\\Documentos\\MIR`.\n**Hecho cuando:** el despliegue a `mirapuntes.pages.dev` no publica ningún archivo de Kanvas ni de agentes.\n**Fuente:** `CLAUDE.md`"
+    },
+    {
+      "id": "EST-02",
+      "title": "Limpieza rápida publicada: tmp/shots, [[FUENTES]] y 3 stubs (EST-04, 06, 07)",
+      "state": "proposed",
+      "group": "EST",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Eliminar `30_Urgencias/Patologia_Aguda/tmp/shots/02-mapa-seleccion.png`, limpiar las 3 referencias huérfanas `[[FUENTES]]` en `01_Meningitis_bacteriana.md`, y resolver los 3 stubs publicados (`Síndrome Hemofagocítico.md`, `Contención farmacologica.md`, `Perlas y errores.md`).\n**Hecho cuando:** 0 residuos temporales, 0 `[[FUENTES]]` y los 3 stubs movidos a `00_Inbox/` o completados.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "EST-03",
+      "title": "Normalizar MUST - Mareo y Vértigo y MUST - Sepsis a texto plano (EST-05)",
+      "state": "proposed",
+      "group": "EST",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Eliminar en `30_Urgencias/MUST/MUST - Mareo y Vértigo.md` el frontmatter YAML, el párrafo meta-editorial, los 16 wikilinks, las 8 negritas `**`, enlaces Markdown y el bloque 7 de fuentes; retirar los 2 wikilinks a PDF de `MUST - Sepsis.md` L146.\n**Hecho cuando:** los 11 archivos de `30_Urgencias/MUST/` pasan validación de texto plano puro (`fm=0, #=0, **=0, [[]]=0`).\n**Fuente:** `CLAUDE.md` y `00_Inbox/AUDITORIA_VAULT_2026-12-20/04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "FC-01",
+      "title": "Paso 5: COVID-19 fact-check (COVID-01 a 08) [YA APLICADO]",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0 · **YA COMPLETADO Y VERIFICADO**\n**Qué:** Actualizado `COVID-19.md` (`last_fact_checked: 2026-12-20`) según IDSA 2025 + CIMA/EMA 2026: estratificación SpO₂ > 94% por riesgo basal, Paxlovid con pauta renal completa (incl. TFGe < 30/HD tras sesión) e interacciones CYP3A/calcineurina, remdesivir sin ajuste renal (3 d ambulatorio vs 5–10 d hospitalario), retirado sotrovimab (0 en vault), tocilizumab vs baricitinib *off-label*, molnupiravir no autorizado.\n**Hecho cuando:** revisado por ti y marcado Done en el tablero.\n**Fuente:** `00_Inbox/FACT_CHECK_2026-07-13/03_Infecciosas.md`"
+    },
+    {
+      "id": "FC-02",
+      "title": "ITS críticas: gonococia, herpes, tricomonas, neurosífilis y PEP embarazo (ITS-02, 06, 07, 08, 12, 13)",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0\n**Qué:** Aplicar las 6 correcciones literales críticas de SEIMC 2026: gonococia (ceftriaxona 500 mg / 1 g ≥ 150 kg sin azitromicina rutinaria; alergia gentamicina + azitro 2 g), herpes primer episodio (valaciclovir 1 g/12 h 7–10 d), neurosífilis alternativa (ceftriaxona 2 g/24 h 10–14 d), tricomoniasis mujeres (metronidazol 500/12 h 7 d), ventana PEP > 72 h valorable y PEP embarazo (TDF/FTC + raltegravir).\n**Hecho cuando:** notas de ITS y material de guardia sincronizados y checkboxes `ITS-02, 06, 07, 08, 12, 13` cerrados.\n**Fuente:** `00_Inbox/FACT_CHECK_2026-07-13/03_Infecciosas.md` · `SEIMC 2026 - ITS.pdf`"
+    },
+    {
+      "id": "FC-03",
+      "title": "ITS muestras y etiología: TAAN, M. genitalium, proctitis/LGV, orquiepididimitis y mpox (ITS-01, 03, 04, 05, 09, 10, 11)",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0\n**Qué:** Reorganizar muestras TAAN por localización (vaginal > endocervical; Gram solo apoyo), añadir bloque operativo completo de *M. genitalium*, ajustar proctitis (doxiciclina 7 d y 21 d solo si LGV), orquiepididimitis (14 d clamidia + cotejo PROA), vaginosis tinidazol (1 g 5 d / 2 g 2 d), cribado serológico dirigido y mpox sin corticoides rutinarios.\n**Hecho cuando:** bloques aplicados, `last_fact_checked` actualizado y checkboxes `ITS-01, 03, 04, 05, 09, 10, 11` cerrados.\n**Fuente:** `00_Inbox/FACT_CHECK_2026-07-13/03_Infecciosas.md` · `SEIMC 2026 - ITS.pdf`"
+    },
+    {
+      "id": "FC-04",
+      "title": "ITS seguimiento, contactos, vacunas, agresión sexual, menores y EIP (ITS-14 a 19)",
+      "state": "proposed",
+      "group": "FC",
+      "deps": ["FC-02", "FC-03"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0\n**Qué:** Incorporar circuito de agresión sexual (< 120 h y > 120 h), ventanas de estudio de contactos, pruebas de curación/seguimiento por patógeno, prevención vacunal/VPH, salvaguarda de menores/adolescentes y marcar EIP como pendiente de conciliación con PROA FJD y Ginecología (sin atribuir a SEIMC).\n**Hecho cuando:** `ITS-01..19` al 100 % cerrados en `FACT_CHECK_2026-07-13/03_Infecciosas.md` e `INDEX.md`.\n**Fuente:** `00_Inbox/FACT_CHECK_2026-07-13/03_Infecciosas.md`"
+    },
+    {
+      "id": "FC-05",
+      "title": "ITU clasificación, urosepsis y selección empírica (ITU-01 a 06)",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0\n**Qué:** Adoptar clasificación terapéutica IDSA 2025 por extensión clínica y gravedad; retirar gentamicina en monoterapia empírica del shock en `Sepsis - Abordaje Inicial (SSC 2026)`; exigir revisión de urocultivos previos en toda ITU complicada; evitar quinolonas empíricas si exposición < 12 meses; contextualizar antibiograma FJD 2022 y desescalada dirigida.\n**Hecho cuando:** `ITU-01..06` aplicados y verificados en notas de ITU/PNA/Sepsis.\n**Fuente:** `00_Inbox/FACT_CHECK_2026-07-13/03_Infecciosas.md` · IDSA 2025 ITU"
+    },
+    {
+      "id": "FC-06",
+      "title": "ITU paso IV→VO, duraciones, bacteriemia, sonda y prostatitis (ITU-07 a 11)",
+      "state": "proposed",
+      "group": "FC",
+      "deps": ["FC-05"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0\n**Qué:** Definir criterios explícitos de paso IV→VO (excluyendo nitrofurantoína/fosfomicina en PNA/bacteriemia), duraciones desde día 1 efectivo (5–7 d FQ / 7 d otros si buena respuesta), acotar ensayo BALANCE en bacteriemia urinaria, alinear ITU asociada a dispositivo y dejar prostatitis marcada fuera de alcance IDSA 2025.\n**Hecho cuando:** `ITU-01..11` cerrados al 100 % en `03_Infecciosas.md` e `INDEX.md`.\n**Fuente:** `00_Inbox/FACT_CHECK_2026-07-13/03_Infecciosas.md`"
+    },
+    {
+      "id": "FC-07",
+      "title": "NAC ATS 2025 y contradicción empírica PROA FJD (NAC-01 a 05)",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0\n**Qué:** Incorporar los 4 PICO de ATS 2025 (POCUS, virus respiratorio positivo, duración y corticoides en NAC grave) y resolver la contradicción empírica local frente a PROA FJD (incluyendo `MUST - Disnea.md` L195–196 y nota principal de NAC).\n**Hecho cuando:** `NAC-01..05` aplicados, verificados y marcados `[x]`; toda la ola `P0-A` queda cerrada.\n**Fuente:** `00_Inbox/FACT_CHECK_2026-07-13/05_Neumologia.md` · ATS 2025 + PROA FJD"
+    },
+    {
+      "id": "FC-08",
+      "title": "Volcar ESC 2026 Insuficiencia Cardiaca",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Actualizar `Insuficiencia cardiaca.md`, `Insuficiencia Cardiaca Aguda (ICA).md`, `Manejo Diurético...` y `Síndrome Cardiorrenal.md` desde `ESC 2026 - Insuficiencia Cardiaca.pdf` (actualmente ancladas en ESC 2021/2023).\n**Hecho cuando:** las notas de IC reflejan recomendaciones 2026 con `fuente:` y `last_fact_checked` actualizados.\n**Fuente:** `Libros y referencias/02_Cardiologia/ESC 2026 - Insuficiencia Cardiaca.pdf`"
+    },
+    {
+      "id": "FC-09",
+      "title": "Volcar ESC/ERA 2026 ECV y ERC (ehag098.pdf)",
+      "state": "proposed",
+      "group": "FC",
+      "deps": ["BIB-01"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Integrar la guía `2026 ESC/ERA CVD and CKD` en `ERC - Manejo de Comorbilidades.md`, `ERC - Prevención.md`, `MOC - CRM 2026` y `Síndrome Cardiovascular-Renal-Metabólico.md`.\n**Hecho cuando:** las 2 notas de ERC tienen `last_fact_checked` actualizado y el hub CRM armoniza AHA/ACC 2026 + ESC/ERA 2026.\n**Fuente:** `Libros y referencias/ehag098.pdf` (ESC/ERA 2026)"
+    },
+    {
+      "id": "FC-10",
+      "title": "Volcar EAU 2026 Urolitiasis e Infecciones Urológicas",
+      "state": "proposed",
+      "group": "FC",
+      "deps": ["FC-06"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Actualizar `Cólico Renoureteral.md` (EAU 2026 Urolitiasis) y `Escroto Agudo y Orquiepididimitis.md` (EAU 2026 Infecciones urológicas), y añadir `fuente:` YAML explícita a `ITU`, `PNA` y `Prostatitis`.\n**Hecho cuando:** las notas urológicas citan EAU 2026 y tienen `last_fact_checked` actualizado.\n**Fuente:** `Libros y referencias/03_Nefrologia_Urologia/EAU-Guidelines-*-2026*.pdf`"
+    },
+    {
+      "id": "FC-11",
+      "title": "Volcar KDIGO 2026 AKI/AKD (borrador revisión pública)",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Revisar `Fracaso Renal Agudo (FRA).md` frente a `KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf`, señalando explícitamente qué recomendaciones provienen del borrador público 2026 frente a KDIGO 2012.\n**Hecho cuando:** `Fracaso Renal Agudo (FRA).md` queda actualizado, etiquetado como draft donde proceda y con `last_fact_checked`.\n**Fuente:** `Libros y referencias/03_Nefrologia_Urologia/KDIGO-2026-AKI-AKD-*.pdf`"
+    },
+    {
+      "id": "FC-12",
+      "title": "Volcar ADA 2026 en Hiperglucemia Simple y completar fuente YAML",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Actualizar `Hiperglucemia Simple.md` con `standards-of-care-2026.pdf` (ADA 2026) y añadir `fuente:` YAML explícita en `CAD` y `SHH`.\n**Hecho cuando:** `09_Endocrino/` alcanza 5/5 notas (100 %) con `last_fact_checked` y `fuente:`.\n**Fuente:** `Libros y referencias/11_Endocrino/standards-of-care-2026.pdf`"
+    },
+    {
+      "id": "FC-13",
+      "title": "Formalizar last_fact_checked en 10_ORL (20 notas · 12 PDFs FJD 2026)",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Revisar las 20/21 notas de `10_ORL/` (que tienen `fecha_revision: 2026-09-29` pero sin `last_fact_checked`), contrastar puntos críticos con los 12 algoritmos FJD ORL 2026 y sincronizar con `02 - Plantilla Policlínicas Urgencias.md`.\n**Hecho cuando:** 21/21 notas de `10_ORL/` tienen `last_fact_checked` y `fuente:` homogéneos.\n**Fuente:** `Libros y referencias/09_Urgencias_FJD/ORL/2026/`"
+    },
+    {
+      "id": "FC-14",
+      "title": "Volcar UpToDate C. difficile y artículo Fife de Vértigo",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Actualizar `PROA - Infecciones Gastrointestinales.md` con el PDF de UpToDate *C. difficile* y formalizar `last_fact_checked` en `Mareo y Vértigo - Abordaje Diagnóstico.md` y `Vértigo en Urgencias.md` con el artículo Fife (Continuum).\n**Hecho cuando:** las 3 notas reflejan sus fuentes locales con `last_fact_checked` actualizado.\n**Fuente:** `Libros y referencias/05_Infecciosas/` y `06_Neurologia/`"
+    },
+    {
+      "id": "FC-15",
+      "title": "Backlog FC: 03_Infecciosas Sepsis y PROA (14 notas)",
+      "state": "proposed",
+      "group": "FC",
+      "deps": ["FC-04", "FC-06", "FC-07"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Auditar las 5 notas de `03_Infecciosas/Sepsis/` frente a `SEPSIS 2026.pdf` + `Evans 2021` y las 9 notas de `03_Infecciosas/PROA/` frente a `PROA FJD.pdf` y guías IDSA/SEIMC ya volcadas.\n**Hecho cuando:** las 14 notas tienen `last_fact_checked` actualizado sin contradicciones con `MUST - Sepsis` ni `03 Boxes`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/03_Fuentes_y_FactCheck.md`"
+    },
+    {
+      "id": "FC-16",
+      "title": "Backlog FC: 02_Neurología (26 notas, 0 % auditado)",
+      "state": "proposed",
+      "group": "FC",
+      "deps": ["BIB-02"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P3\n**Qué:** Planificar y ejecutar el fact-check de las 26 notas de `02_Neuro/` (`Ictus`, `HIC`, `HSA`, `Status Epiléptico`, `Meningitis`, `HTIC`, `Coma`, `TCE`, `TVC`, `Mielopatías`, `Crisis Miasténica`, `GBS`, `SNM`, 5 cefaleas, etc.), priorizando urgencias neurológicas.\n**Hecho cuando:** todas las notas críticas de `02_Neuro/` cuentan con `fuente:` y `last_fact_checked`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/03_Fuentes_y_FactCheck.md`"
+    },
+    {
+      "id": "FC-17",
+      "title": "Backlog FC: 12_Traumatología (30 notas, 0 % auditado)",
+      "state": "proposed",
+      "group": "FC",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P3\n**Qué:** Auditar progresivamente las 30 notas de `12_Traumatologia/` usando `POLITRAUMA FJD`, guías SERMEF y protocolos de urgencias traumatológicas.\n**Hecho cuando:** `12_Traumatologia/` cuenta con `last_fact_checked` en sus patologías prioritarias de guardia.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/03_Fuentes_y_FactCheck.md`"
+    },
+    {
+      "id": "FC-18",
+      "title": "Backlog FC: Neumo, Psiquiatría, Digestivo, Hemato, Derma, Gine y Heridas (29 notas)",
+      "state": "proposed",
+      "group": "FC",
+      "deps": ["BIB-02"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P3\n**Qué:** Completar el fact-check de las notas pendientes en `04_Neumo` (9), `14_Psiquiatria` (6), `05_Digestivo` (5), `08_Hematologia` (4), `13_Dermatologia` (3), `15_Ginecologia` (1) y `16_Heridas` (1).\n**Hecho cuando:** el 100 % de `10_Patologias/` tiene `last_fact_checked` actualizado.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/03_Fuentes_y_FactCheck.md`"
+    },
+    {
+      "id": "GRD-01",
+      "title": "Paso 1: Críticos 03 Boxes + Colitis y Cirrosis (CONS-B01 a B09) [YA APLICADO]",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0 · **YA COMPLETADO Y VERIFICADO**\n**Qué:** Corregidos `CONS-B01..B09` en `03 Boxes` (Metilprednisolona 40 mg/d, Vitamina D UI/d, Urea 30 g/d, Glucosa 100–150 g/d, SHR Cr > 1 mg/dL, Runyon PBS > 1 g/dL, NaHCO₃ + SZC/patiromer, medicación hiperglucemiante, sepsis urinaria) y propagaciones en `Colitis Ulcerosa.md` y `Complicaciones de la Cirrosis Hepática.md`.\n**Hecho cuando:** revisado por ti y marcado Done en el tablero.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-02",
+      "title": "Paso 2: Críticos 02 Policlínicas + Respibien/EPOS (CONS-P01 a P06) [YA APLICADO]",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0 · **YA COMPLETADO Y VERIFICADO**\n**Qué:** Corregidos `CONS-P01..P06` en `02 Policlínicas` y `Estreñimiento Agudo.md` (Enema Casen 250 mL, alcohol mL, Valaciclovir renal + Brivudina ±4 sem, Naproxeno 825 mg, zolmitriptán 5 mg IN + octreotida 100 µg SC, eliminado duplicado COLECISTITIS, retirado Respibien rutinario en OMS/rinosinusitis según EPOS 2020/NICE NG79).\n**Hecho cuando:** revisado por ti y marcado Done en el tablero.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-03",
+      "title": "Paso 3: Críticos 11 MUST + Lorazepam (CONS-M01 a M08) [YA APLICADO]",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0 · **YA COMPLETADO Y VERIFICADO**\n**Qué:** Corregidos `CONS-M01..M08` en 6 `MUST` y propagaciones: eliminado `Lorazepam 1-40 mg IM` (0 en vault), dexametasona MBA `10 mg/6 h × 4 d`, EPOC amoxi/clav 500/125, adrenalina IV 100 mL, ceftriaxona biliar + aviso Ringer Lactato, pancreatitis WATERFALL/ACG 2024 y contraindicación de tacto rectal en neutropenia febril. Texto plano puro intacto.\n**Hecho cuando:** revisado por ti y marcado Done en el tablero.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-04",
+      "title": "Altos 03 Boxes — Bloque 1: Cardio, Neumo y Neuro (CONS-B10 a B15)",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los 6 hallazgos altos `CONS-B10..B15` en `50_Guardias/03 - Protocolos Rápidos Boxes Urgencias.md` con cotejo CIMA/`10_Patologias/`, manteniendo el formato copia-pega autosuficiente.\n**Hecho cuando:** `CONS-B10..B15` verificados y marcados `[x]` en `01_Consistencia_MUST_Guardias.md`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-05",
+      "title": "Altos 03 Boxes — Bloque 2: Digestivo, Nefro/Iones e Infecciosas (CONS-B16 a B22)",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los 7 hallazgos altos `CONS-B16..B22` en `50_Guardias/03 - Protocolos Rápidos Boxes Urgencias.md` sincronizados con `10_Patologias/`, PROA FJD y CIMA.\n**Hecho cuando:** todos los hallazgos altos de `03 Boxes` (`CONS-B10..B22`) están verificados y marcados `[x]`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-06",
+      "title": "Altos 02 Policlínicas — Bloque 1: Infecciosas, ORL y Respiratorio (CONS-P07 a P13)",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los 7 hallazgos altos `CONS-P07..P13` en `50_Guardias/02 - Plantilla Policlínicas Urgencias.md` con cotejo CIMA, PROA FJD y algoritmos ORL 2026.\n**Hecho cuando:** `CONS-P07..P13` verificados y marcados `[x]` en `01_Consistencia_MUST_Guardias.md`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-07",
+      "title": "Altos 02 Policlínicas — Bloque 2: Digestivo, Trauma, Uro y Otros (CONS-P14 a P20)",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los 7 hallazgos altos `CONS-P14..P20` en `50_Guardias/02 - Plantilla Policlínicas Urgencias.md` manteniendo la plantilla lista para copiar y pegar en consulta.\n**Hecho cuando:** todos los hallazgos altos de `02 Policlínicas` (`CONS-P07..P20`) están verificados y marcados `[x]`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-08",
+      "title": "Altos MUST — Bloque 1: Agitación, Cefalea y Déficit Neurológico",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los hallazgos altos de `CONS-M09..M36` correspondientes a `MUST - Agitación Psicomotriz.md`, `MUST - Cefalea.md` y `MUST - Déficit Neurológico.md` (con cotejo CIMA/guías; marcar explícitamente si algún punto depende de `Manual Cefaleas 2026.pdf`).\n**Hecho cuando:** cambios verificados en texto plano puro y checkboxes cerrados.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-09",
+      "title": "Altos MUST — Bloque 2: Disnea y Dolor Torácico",
+      "state": "proposed",
+      "group": "GRD",
+      "deps": ["FC-07"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los hallazgos altos de `CONS-M09..M36` correspondientes a `MUST - Disnea.md` y `MUST - Dolor Torácico.md`, alineados con `NAC ATS 2025`, PROA FJD, GEMA 5.5 y SCA/ESC.\n**Hecho cuando:** ambos `MUST` quedan verificados en texto plano puro y checkboxes cerrados.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-10",
+      "title": "Altos MUST — Bloque 3: Dolor Abdominal, Fiebre sin Foco y Sepsis",
+      "state": "proposed",
+      "group": "GRD",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los hallazgos altos de `CONS-M09..M36` correspondientes a `MUST - Dolor Abdominal.md`, `MUST - Fiebre sin Foco.md` y `MUST - Sepsis.md` frente a `SEPSIS 2026.pdf` y PROA FJD.\n**Hecho cuando:** los 3 `MUST` quedan verificados en texto plano puro y checkboxes cerrados.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-11",
+      "title": "Altos MUST — Bloque 4: Mareo/Vértigo, Síncope e Intoxicaciones",
+      "state": "proposed",
+      "group": "GRD",
+      "deps": ["EST-03"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Resolver los hallazgos altos de `CONS-M09..M36` correspondientes a `MUST - Mareo y Vértigo.md`, `MUST - Síncope.md` y `MUST - Intoxicaciones.md` manteniendo formato de texto plano puro.\n**Hecho cuando:** los 3 `MUST` quedan verificados y los 28 hallazgos altos de `MUST` están 100 % cerrados.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "GRD-12",
+      "title": "Hallazgos moderados en 02 Policlínicas, 03 Boxes y 11 MUST (55 hallazgos)",
+      "state": "proposed",
+      "group": "GRD",
+      "deps": ["GRD-04", "GRD-05", "GRD-06", "GRD-07", "GRD-08", "GRD-09", "GRD-10", "GRD-11"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Cerrar los 55 hallazgos moderados (`🟢`) de `01_Consistencia_MUST_Guardias.md` en `02 Policlínicas`, `03 Boxes` y los 11 `MUST` una vez resueltos todos los altos.\n**Hecho cuando:** `01_Consistencia_MUST_Guardias.md` queda sin hallazgos críticos, altos ni moderados pendientes.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/01_Consistencia_MUST_Guardias.md`"
+    },
+    {
+      "id": "FRM-01",
+      "title": "Paso 4: Críticos 20_farmacos + Acenocumarol.md (P0-C) [YA APLICADO]",
+      "state": "proposed",
+      "group": "FRM",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P0 · **YA COMPLETADO Y VERIFICADO**\n**Qué:** Corregidos `FARM-03` (Haloperidol máx. 20 mg/d en 3 notas), `FARM-06` (Quelantes K+ sorbitol/intervalos), `FARM-08` (creada `20_farmacos/Acenocumarol.md` y enlazada en MOC), `FARM-09` (`Shock.md` adrenalina 0,05–0,5 µg/kg/min + `Adrenalina.md`), `FARM-10` (Noradrenalina SSC 2026), `FARM-11` (Valproato 40 mg/kg + carbapenémicos) y `FARM-12` (Nitroglicerina 0,3–0,6 mg/h + PDE5i).\n**Hecho cuando:** revisado por ti y marcado Done en el tablero.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/02_Farmacos.md`"
+    },
+    {
+      "id": "FRM-02",
+      "title": "Normalizar las 6 fichas fuera de plantilla CLAUDE.md (FARM-01 a 06)",
+      "state": "proposed",
+      "group": "FRM",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Adaptar `AINEs.md`, `Diazepam.md`, `Haloperidol.md`, `ISRS - Inhibidores Selectivos de la Recaptacion de Serotonina.md`, `Lorazepam.md` y `Quelantes de K+.md` a los encabezados exactos de `CLAUDE.md` (`**Clase:**`, `**Fuente:**`, `## 1.`–`## 5.`, `## 🔗 Relacionados`) y corregir sus hallazgos clínicos altos (citalopram/escitalopram máx. ancianos, diazepam estatus epiléptico, interacciones AINEs/ISRS) con CIMA.\n**Hecho cuando:** las 6 fichas funcionan con `/dosis` e `/interaccion` y tienen `last_fact_checked` actualizado.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/02_Farmacos.md`"
+    },
+    {
+      "id": "FRM-03",
+      "title": "Conciliar 13 fármacos de alto riesgo de guardia (FARM-13)",
+      "state": "proposed",
+      "group": "FRM",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Completar con CIMA interacciones CYP/P-gp, ajuste renal/HD, antídotos y discrepancias de guardia en `Apixabán`, `Rivaroxabán`, `Dabigatrán`, `Edoxabán`, `Enoxaparina`, `Heparina`, `Amiodarona` y los otros 6 fármacos críticos de `FARM-13`.\n**Hecho cuando:** los 13 fármacos quedan sin contradicciones con `03 Boxes` ni `MUST` y con `last_fact_checked` actualizado.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/02_Farmacos.md`"
+    },
+    {
+      "id": "FRM-04",
+      "title": "Crear fichas urgentes — Lote 1 Cardio/HTA IV y Antiagregación (6 fichas)",
+      "state": "proposed",
+      "group": "FRM",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P1\n**Qué:** Crear con plantilla `CLAUDE.md` + CIMA/AEMPS y enlazar en `90_MOCs/MOC - FARMACOS.md`: `Labetalol.md`, `Nicardipino.md`, `Urapidilo.md`, `Enalapril.md`, `Clopidogrel.md` y `Ticagrelor.md` (los 6 más referenciados en enlaces rotos de guardia).\n**Hecho cuando:** las 6 fichas pasan validación de plantilla, YAML y CIMA y quedan enlazadas en `MOC - FARMACOS.md`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/02_Farmacos.md` y `04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "FRM-05",
+      "title": "Crear fichas urgentes — Lote 2 Antídotos, Vasodilatadores y Soporte (6 fichas)",
+      "state": "proposed",
+      "group": "FRM",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Crear con plantilla `CLAUDE.md` + CIMA/AEMPS y enlazar en `MOC - FARMACOS.md`: `Nitroprusiato.md`, `Hidralazina.md`, `Losartán.md`, `Tiamina.md`, `Ondansetrón.md` e `Idarucizumab.md`.\n**Hecho cuando:** las 6 fichas cumplen plantilla CIMA, resuelven enlaces rotos en `20_farmacos/`/`30_Urgencias/` y están en el MOC.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/02_Farmacos.md` y `04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "FRM-06",
+      "title": "Corregir 18 fichas con plantilla menor + secciones invertidas (FARM-07)",
+      "state": "proposed",
+      "group": "FRM",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Reordenar `## 1.` ↔ `## 5.` en `Rivaroxabán.md` y `Heparina.md`; añadir `**Fuente:**` en `Finerenona`, `Metformina`, `Sacubitrilo-Valsartan` e `iDPP4`; añadir `## 🔗 Relacionados` en las 14 fichas nuevas faltantes; eliminar el encabezado duplicado en `Insulina.md` L48/52.\n**Hecho cuando:** 143/143 fichas de `20_farmacos/` cumplen el 100 % de la plantilla `CLAUDE.md`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/02_Farmacos.md`"
+    },
+    {
+      "id": "FRM-07",
+      "title": "Backlog last_fact_checked en 121 fichas de 20_farmacos/",
+      "state": "proposed",
+      "group": "FRM",
+      "deps": ["FRM-02", "FRM-03"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P3\n**Qué:** Auditar por lotes terapéuticos frente a CIMA las fichas restantes de `20_farmacos/` sin `last_fact_checked`, completando interacciones CYP, ajuste renal (39 fichas sin mención) y embarazo/lactancia (96 sin mención).\n**Hecho cuando:** cobertura completa de `last_fact_checked` e interacciones en `20_farmacos/`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/02_Farmacos.md`"
+    },
+    {
+      "id": "EST-04",
+      "title": "Reparar enlaces rotos Cat A (7 destinos) y aliases faltantes (EST-01, EST-02a)",
+      "state": "proposed",
+      "group": "EST",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Corregir las 11 ocurrencias Cat A (`Diabetes Mellitus`, `Artritis cristalina / Gota`, `Estado Epiléptico`, `Insuficiencia cardíaca con FE reducida`, `dexametasona`, `EII`, `Meningitis Bacteriana`) y añadir aliases seguros en notas existentes (`AAS`, `Anafilaxia`, `Insuficiencia Renal Aguda`, `SCA`, `RCP y Soporte Vital Avanzado`, `Psoriasis`).\n**Hecho cuando:** 0 enlaces rotos Cat A y los enlaces con alias resuelven en Obsidian y Quartz.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "EST-05",
+      "title": "Resolver enlaces rotos Cat C: PDFs, HTML e imágenes ausentes (EST-03)",
+      "state": "proposed",
+      "group": "EST",
+      "deps": ["BIB-02"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P2\n**Qué:** Resolver las 79 ocurrencias Cat C (50× `Manual 12 Oct`, flujogramas HTML de Síncope y Gramnegativos, 14 fotos faltantes en `Curso COT apuntes/`, `Meningitis_bacteriana_aguda_0.6.docx`, imagen de `Fotodermatosis.md`), ya sea recuperando archivos o retirando enlaces muertos.\n**Hecho cuando:** 0 enlaces rotos a archivos binarios/HTML inexistentes en notas publicadas.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "EST-06",
+      "title": "Triage de los 6 borradores en 00_Inbox/ (INB-01)",
+      "state": "proposed",
+      "group": "EST",
+      "deps": ["FC-04"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P3\n**Qué:** Promover `Salazopirina.md` → `20_farmacos/Sulfasalazina.md` (con CIMA), retirar/archivar `ITS charla livemed.md` (errores frente a SEIMC 2026) y decidir promoción o archivo de los 4 borradores restantes en `00_Inbox/`.\n**Hecho cuando:** `00_Inbox/` no contiene borradores obsoletos ni duplicados con notas publicadas.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "EST-07",
+      "title": "Completar tablas /score faltantes: NEWS2, GRACE, MELD, HFA-PEFF, Alvarado, Ranson + HEART/TIMI (EST-09)",
+      "state": "proposed",
+      "group": "EST",
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P3\n**Qué:** Añadir tablas de puntuación estructuradas legibles por `/score` en las 6 escalas solo mencionadas (`NEWS2`, `GRACE`, `MELD`, `HFA-PEFF`, `Alvarado`, `Ranson`) e incorporar `HEART` y `TIMI` en las notas de dolor torácico/SCA.\n**Hecho cuando:** las 30/30 escalas clínicas evaluadas tienen tabla explícita utilizable por `/score`.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/04_Estructura_Enlaces_Inbox.md`"
+    },
+    {
+      "id": "EST-08",
+      "title": "Consolidar solapamientos temáticos entre 10_Patologias y 30_Urgencias (EST-08)",
+      "state": "proposed",
+      "group": "EST",
+      "deps": ["FC-07", "FC-09"],
+      "at": "2026-12-20T23:17:25Z",
+      "by": "antigravity",
+      "desc": "**Prioridad:** P3\n**Qué:** Definir fuente única de verdad y enlaces cruzados entre notas solapadas (`Síncope`, `NAC`, `Vértigo`, `Meningitis`, `CRM_2026_Revision_Aislada/`) sin renombrar notas publicadas para preservar URLs de Quartz.\n**Hecho cuando:** no existen contradicciones entre parejas solapadas y cada una enlaza claramente a la referencia principal.\n**Fuente:** `00_Inbox/AUDITORIA_VAULT_2026-12-20/04_Estructura_Enlaces_Inbox.md`"
+    }
+  ]
+}
