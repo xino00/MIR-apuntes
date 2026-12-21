@@ -206,7 +206,3 @@ No iniciar tratamiento de campo si hay duda de melanoma/CEC. Explicar antes erit
 - [CIMA — Klisyri 10 mg/g (tirbanibulina 1 %)](https://cima.aemps.es/cima/dochtml/ft/1211558001/FT_1211558001.html).
 - [CIMA — fichas técnicas oficiales](https://cima.aemps.es/cima/publico/home.html).
 - [[Melanoma y cáncer cutáneo no melanoma]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 07 - Queratosis actínicas|Dermatología 07 - Queratosis actínicas]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

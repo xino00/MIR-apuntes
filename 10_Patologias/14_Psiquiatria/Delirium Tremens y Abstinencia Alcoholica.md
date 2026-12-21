@@ -124,7 +124,7 @@ El tratamiento principal es con BDZ por vía IV preferiblemente, en dosis sufici
 
 **Régimen 1:** 8 mg IV, IM o vo cada 15 min según necesidad. Tras 16 mg, si el delirium persiste: bolo de 8 mg y luego 10-30 mg/h
 
-**Régimen 2:** 1-4 mg IV cada 5-15 min según necesidad. Alternativamente, 1-40 mg IM cada 30-60 min
+**Régimen 2:** 1-4 mg IV cada 5-15 min según necesidad. Alternativamente, 1-4 mg IM cada 30-60 min (monitorización respiratoria estrecha)
 
 > [!tip] Elección de BDZ según función hepática
 > - **Diazepam / Clordiazepóxido**: vida media larga, metabolitos activos → eficaces, pero riesgo de encefalopatía en hepatopatía avanzada y de acumulación

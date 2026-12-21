@@ -26,7 +26,7 @@ last_fact_checked: 2026-04-21
 **Tratamiento al alta:**
 - Hidratación abundante. Dieta rica en fibra, fruta y verdura. Vigilar número y aspecto de las deposiciones.
 - MOVICOL 1 sobre cada 8h para asegurar una deposición abundante diaria.
-- Si pasan más de 2 días sin hacer deposición, se aplicará un MICROENEMA MICRALAX. Si no es efectivo, administrar ENEMA CASEN 250mg.
+- Si pasan más de 2 días sin hacer deposición, se aplicará un MICROENEMA MICRALAX. Si no es efectivo, administrar ENEMA CASEN 250 mL (evitar/precaución si ERC avanzada, deshidratación, obstrucción o anciano frágil).
 - CINITAPRIDA 1 comprimido cada 12h durante 3 días y posteriormente, 1 comprimido al día durante 1 semana.
 - Si dolor abdominal, BROMURO DE BUTILESCOPOLAMINA (Buscapina) 1 comprimido cada 8h de forma puntual. Si persiste el dolor, consultar de nuevo.
 - Control por su Médico de Atención Primaria.
@@ -63,7 +63,7 @@ Si dolor: paracetamol / metamizol
 ***** Tratamiento al alta:**
 - Hidratación abundante. Dieta rica en fibra, fruta y verdura. Vigilar número y aspecto de las deposiciones.
 - MOVICOL 1 sobre cada 8h para asegurar una deposición abundante diaria
-- Si pasan más de 2 días sin hacer deposición, se aplicará un MICROENEMA MICRALAX. Si no es efectivo, administrar ENEMA CASEN 250mg.
+- Si pasan más de 2 días sin hacer deposición, se aplicará un MICROENEMA MICRALAX. Si no es efectivo, administrar ENEMA CASEN 250 mL (evitar/precaución si ERC avanzada, deshidratación, obstrucción o anciano frágil).
 - CINITAPRIDA 1 comprimido cada 12h durante 3 días y posteriormente, 1 comprimido al día durante 1 semana.
 - Si dolor abdominal, BROMURO DE BUTILESCOPOLAMINA (Buscapina) 1 comprimido cada 8h de forma puntual. Si persiste el dolor, consultar de nuevo.
 - Control por su Médico de Atención Primaria.

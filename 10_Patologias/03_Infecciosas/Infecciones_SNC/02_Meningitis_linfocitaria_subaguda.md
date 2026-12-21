@@ -1,3 +1,7 @@
+---
+tags: [infecciosas, neuro, patologia]
+---
+
 # MENINGITIS LINFOCITARIA, ASÉPTICA, SUBAGUDA Y CRÓNICA DEL ADULTO
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

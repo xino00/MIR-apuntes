@@ -118,7 +118,7 @@ Paciente con antecedentes psiquiátricos y SIN datos de organicidad (esquizofren
   * Olanzapina 5-10 mg VO o IM (Manual Tabla 9; máx. 20 mg/24 h). Riesgo de hiperglucemia e hipotensión. En ancianos o insuficiencia renal, iniciar a 2,5-5 mg.
   * Aripiprazol 5-10 mg VO o IM (máx. 30 mg/24 h). No alarga el QTc y seda menos; principal efecto adverso la acatisia. No precisa ajuste en insuficiencia renal/hepática.
   * Risperidona 1-2 mg VO (máx. 6 mg/24 h); solución oral útil. En ancianos iniciar a 0,25-0,5 mg (Manual Tabla 9).
-- ALTERNATIVA CLÁSICA, haloperidol 5 mg VO, SC o IV (Manual Tabla 9; máx. 100 mg/24 h). Baja el umbral convulsivo; riesgo de extrapiramidalismo y de prolongación del QTc (sobre todo IV y a dosis altas). Sigue siendo opción válida, en especial por vía parenteral.
+- ALTERNATIVA CLÁSICA, haloperidol 5 mg VO o IM (CIMA: vía IM autorizada en agitación aguda, repetible cada 1 h, máx. 20 mg/24 h; habitualmente ≤15 mg/día; vía IV no autorizada/off-label, reservar solo con monitorización ECG continua por riesgo de QTc/torsades). Baja el umbral convulsivo; riesgo de extrapiramidalismo y prolongación de QTc. Contraindicado en Parkinson y demencia por cuerpos de Lewy.
 - COMBINACIÓN CON BENZODIACEPINA para potenciar el efecto en agitación intensa (clásico "haloperidol + BDZ"): añade midazolam 7,5-15 mg/24 h (vida media ultracorta <6 h, útil en agitación intensa) o lorazepam. El diazepam y el clorazepato dipotásico son de elección por su disponibilidad parenteral.
 - NO administres olanzapina IM y benzodiacepina IM a la vez: deja al menos 1 hora entre ambas (riesgo de hipotensión y depresión respiratoria/cardiorrespiratoria).
 
@@ -145,7 +145,7 @@ BENZODIACEPINA (elegir según función hepática):
   * Pauta según síntomas: 10-20 mg IV o VO cada 1-4 h según necesidad.
   * Pauta de carga/escalada: 5 mg IV (a 2,5 mg/min) → si precisa, 10 mg a los 10 min → si precisa, 10 mg a los 10 min → si precisa, 20 mg a los 10 min → continuar a 5-20 mg/h según necesidad.
 - Lorazepam (vida media corta, SIN metabolitos activos → PREFERIBLE en hepatopatía, ancianos y EPOC):
-  * 1-4 mg IV cada 5-15 min según necesidad; alternativamente 1-40 mg IM cada 30-60 min.
+  * 1-4 mg IV cada 5-15 min según necesidad; alternativamente 1-4 mg IM cada 30-60 min (monitorizar depresión respiratoria y vía aérea).
   * Pauta de carga: 8 mg IV/IM/VO cada 15 min según necesidad; tras 16 mg, si persiste el delirium, bolo de 8 mg y luego 10-30 mg/h.
 
 MANEJO DE LA HIPERACTIVIDAD AUTONÓMICA Y CASOS REFRACTARIOS:

@@ -1,6 +1,6 @@
 ---
 aliases: [Mepolizumab, Nucala]
-tags: [farmaco, biologico, anti-IL5, neumo, reuma]
+tags: [farmaco, biologico, anti-il5, neumo, reuma]
 ---
 # Mepolizumab
 

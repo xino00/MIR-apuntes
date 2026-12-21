@@ -1,6 +1,6 @@
 ---
 aliases: [Dupilumab, Dupixent]
-tags: [farmaco, biologico, anti-IL4, anti-IL13, neumo, dermatologia]
+tags: [farmaco, biologico, anti-il4, anti-il13, neumo, dermatologia]
 ---
 # Dupilumab
 

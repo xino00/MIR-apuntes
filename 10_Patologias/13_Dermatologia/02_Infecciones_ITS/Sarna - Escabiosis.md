@@ -139,7 +139,3 @@ El **Manual 12 de Octubre 2022, tabla 6, p. 1038**, describe **crema al 5% duran
 > **Tratamiento:** producto y pauta completos [ ], superficie/tiempo de aplicación o peso si oral [ ], fecha y criterio de segunda administración [ ]; consultar [[#Tratamiento de la sarna clásica]]. Sarna costrosa: circuito especializado.
 > **Contactos y ambiente:** contactos identificados y tratamiento simultáneo [ ]; instrucciones entregadas según [[#Contactos y ambiente]].
 > **Seguimiento:** revisión [ ]; explicar prurito residual y reevaluar si hay lesiones específicas nuevas, pus, fiebre o empeoramiento, sin indicar retratamiento por picor aislado. Ver [[#Seguimiento]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Sarna - Escabiosis|Sarna - Escabiosis]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

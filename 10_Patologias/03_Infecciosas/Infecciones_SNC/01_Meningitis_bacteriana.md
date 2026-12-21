@@ -1,3 +1,7 @@
+---
+tags: [infecciosas, neuro, urgencias, patologia]
+---
+
 # Meningitis bacteriana aguda del adulto
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

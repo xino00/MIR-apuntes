@@ -1,6 +1,6 @@
 ---
 aliases: [Dulaglutida, Trulicity, arGLP-1]
-tags: [farmaco, endocrino, arGLP1, DM2]
+tags: [farmaco, endocrino, arglp1, dm2]
 ---
 # Dulaglutida
 

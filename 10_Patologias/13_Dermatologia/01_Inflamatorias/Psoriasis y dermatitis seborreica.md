@@ -238,7 +238,3 @@ last_fact_checked: 2026-08-02
 - [BAD/BPG — guía para uso seguro de PUVA (2015)](https://academic.oup.com/bjd/article/174/1/24/6616636).
 - [BAD/BPG — guía de fototerapia NB-UVB (2022)](https://doi.org/10.1111/bjd.21669).
 - [[Corticoides tópicos]] · [[Eritrodermia]] · [[Liquen plano]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 10 - Psoriasis y dermatitis seborreica|Dermatología 10 - Psoriasis y dermatitis seborreica]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -1,3 +1,7 @@
+---
+tags: [infecciosas, neuro, urgencias, patologia]
+---
+
 # INFECCIONES PARAMENÍNGEAS Y MEDULARES
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

@@ -107,7 +107,3 @@ last_fact_checked: 2026-08-02
 - [British Association of Dermatologists — Lichen planus, consenso actualizado en marzo de 2024](https://www.bad.org.uk/pils/lichen-planus).
 - [British Association of Dermatologists — Lichen planopilaris](https://www.bad.org.uk/pils/lichen-planopilaris).
 - Las pautas sistémicas o intralesionales deben comprobarse en guía específica y CIMA antes de prescribir.
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Liquen plano|Liquen plano]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

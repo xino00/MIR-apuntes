@@ -325,7 +325,3 @@ La secuencia del curso **lesión → distribución → síntomas → afectación
 - [[Toxicodermias y dermatosis reactivas]]
 - [[Corticoides tópicos]]
 - [[Púrpura cutánea aguda]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 01 - Exploración y lesiones elementales|Dermatología 01 - Exploración y lesiones elementales]] · [[95_Apoyo/Archivo Dermatología/Originales/Original - SEMIOLOGÍA DERMA|SEMIOLOGÍA DERMA]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

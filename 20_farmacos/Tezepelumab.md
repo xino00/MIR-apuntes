@@ -1,6 +1,6 @@
 ---
 aliases: [Tezepelumab, Tezspire]
-tags: [farmaco, biologico, anti-TSLP, neumo]
+tags: [farmaco, biologico, anti-tslp, neumo]
 ---
 # Tezepelumab
 

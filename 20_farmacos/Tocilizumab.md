@@ -1,6 +1,6 @@
 ---
 aliases: [Tocilizumab, RoActemra, Actemra]
-tags: [farmaco, biologico, anti-IL6, reuma, oncologia, COVID]
+tags: [farmaco, biologico, anti-il6, reuma, oncologia, covid]
 ---
 # Tocilizumab
 

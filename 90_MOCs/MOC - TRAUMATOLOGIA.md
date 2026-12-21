@@ -46,6 +46,7 @@ description: "Índice de traumatología: lumbalgia, esguinces, fracturas, herida
 
 ### 🔧 Procedimientos y Plantillas
 - [[Heridas y Suturas]]
+- [[VACUNA TETANOS]]
 - [[Tendinitis - Plantilla General]]
 - [[Traumatismo General - Plantilla]]
 

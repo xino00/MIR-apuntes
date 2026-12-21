@@ -1,5 +1,5 @@
 ---
-tags: [plantilla, guardia, pediatría]
+tags: [plantilla, guardia, pediatria]
 ---
 
 **AFTAS**

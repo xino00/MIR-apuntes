@@ -94,8 +94,6 @@ description: "Acceso práctico a Dermatología por áreas: bases, inflamatorias,
 | Pediatría | [[Dermatología pediátrica]] |
 | Oncohematología | [[Lesiones cutáneas en el paciente oncohematológico]] |
 
-Los originales, las correspondencias y las verificaciones pendientes constan en el [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|registro de reorganización]]. Los archivos históricos están excluidos de la búsqueda habitual por la configuración del vault.
-
 ## Enlaces con otras áreas
 
 - [[Úlceras por Presión]]

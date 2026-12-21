@@ -207,7 +207,3 @@ Erupción limitada a fotoexpuestas con corte por ropa/reloj: revisar **fármacos
 - [British Association of Dermatologists — urticaria solar](https://www.bad.org.uk/pils/solar-urticaria) y [erupción polimorfa lumínica](https://www.bad.org.uk/pils/polymorphic-light-eruption).
 - [CIMA — fichas técnicas oficiales](https://cima.aemps.es/cima/publico/home.html).
 - [[Dermatitis de contacto]] · [[Manifestaciones cutáneas de enfermedades sistémicas]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 17 - Fotodermatosis|Dermatología 17 - Fotodermatosis]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

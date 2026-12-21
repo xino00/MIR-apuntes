@@ -517,14 +517,14 @@ Mantener como `pendiente de fuente específica vigente`, sin cambios clínicos a
 
 ## Aprobación COVID-19
 
-- [ ] COVID-01
-- [ ] COVID-02
-- [ ] COVID-03
-- [ ] COVID-04
-- [ ] COVID-05
-- [ ] COVID-06
-- [ ] COVID-07
-- [ ] COVID-08
+- [x] COVID-01
+- [x] COVID-02
+- [x] COVID-03
+- [x] COVID-04
+- [x] COVID-05
+- [x] COVID-06
+- [x] COVID-07
+- [x] COVID-08
 
 ## Enlaces
 

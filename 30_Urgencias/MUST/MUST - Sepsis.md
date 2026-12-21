@@ -51,7 +51,7 @@ FOCO
 - Orofaringe, oídos y senos; auscultación cardiopulmonar (condensación, soplos nuevos); abdomen con Murphy y puñopercusión renal bilateral; signos meníngeos (rigidez de nuca, Kernig, Brudzinski); articulaciones (artritis séptica).
 
 DISPOSITIVOS Y ZONAS OCULTAS
-- Revisa los puntos de inserción de cualquier catéter o sonda y, según el caso, valora tacto rectal y exploración genital o perineal (gangrena de Fournier).
+- Revisa los puntos de inserción de cualquier catéter o sonda y, según el caso, valora tacto rectal y exploración genital o perineal (gangrena de Fournier; NUNCA tacto rectal en neutropenia febril por riesgo de translocación/bacteriemia).
 
 
 4- QUÉ PRUEBAS PEDIR

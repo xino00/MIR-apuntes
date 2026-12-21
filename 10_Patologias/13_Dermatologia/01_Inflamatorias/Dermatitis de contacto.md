@@ -119,7 +119,3 @@ Patrones orientativos:
 - [British Association of Dermatologists — Contact dermatitis, información consensuada actualizada en 2025](https://www.bad.org.uk/pils/contact-dermatitis).
 - [British Association of Dermatologists — guideline for the management of contact dermatitis (2017)](https://onlinelibrary.wiley.com/doi/10.1111/bjd.15239).
 - [European Society of Contact Dermatitis — guideline for diagnostic patch testing, actualización 2026](https://onlinelibrary.wiley.com/doi/10.1111/cod.70195).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatitis de contacto|Dermatitis de contacto]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

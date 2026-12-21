@@ -48,8 +48,8 @@ description: "Shock: clasificación (hipovolémico, cardiogénico, obstructivo, 
 | Fármaco | Actividad | Dosis | Indicación principal |
 | :--- | :--- | :--- | :--- |
 | **Noradrenalina** | Agonista $\alpha_1$ | **0,1 - 2 µg/kg/min**, **IV en perfusión** (*Ej: diluir 16 mg en 250 ml SS 0.9% e iniciar a 10 ml/h para 75 kg*) | Vasopresor de 1ª elección |
-| **[[Adrenalina]]** | Agonista $\beta_1, \beta_2, \alpha_1$ | Bajas: **0,005 - 0,02 µg/kg/min**, **IV**<br>Altas: **> 0,03 µg/kg/min**, **IV** | Vasopresor más potente |
-| **Vasopresina** | Vasoconstrictor V1, V2 | **0,04 UI/min**, **IV en perfusión** | 2º vasopresor en shock séptico, sumado a noradrenalina |
+| **[[Adrenalina]]** | Agonista $\beta_1, \beta_2, \alpha_1$ | **0,05 - 0,5 µg/kg/min**, **IV en perfusión** *(efecto predominante $\beta$ a dosis bajas 0,01-0,05 y $\alpha$ creciente >0,05-0,1)* | 2º vasopresor / inotrópico potente |
+| **Vasopresina** | Vasoconstrictor V1, V2 | **0,01 - 0,03 UI/min**, **IV en perfusión** *(dosis fija SSC 2026)* | 2º vasopresor en shock séptico, sumado a noradrenalina |
 | **[[Dobutamina]]** | Inotrópico $\beta_1$ | **2 - 20 µg/kg/min**, **IV en perfusión** | Inotrópico de 1ª elección para aumentar gasto cardíaco |
 
 ### 4. Manejos Específicos Adicionales
@@ -57,7 +57,7 @@ description: "Shock: clasificación (hipovolémico, cardiogénico, obstructivo, 
   - Iniciar noradrenalina precozmente. Administrar antibioterapia empírica precoz y control de foco.
   - **[[Hidrocortisona]]**: **50 mg**, **IV**, **cada 6h** (durante 7 días) si no hay respuesta a noradrenalina inicial.
 - **Shock Anafiláctico:**
-  - **[[Adrenalina]]**: **0,3 - 0,5 mg**, **IM**, en región anterolateral del cuádriceps. Repetir cada 5-15 min si TAM < 65.
+  - **[[Adrenalina]]**: **0,3 - 0,5 mg**, **IM**, en cara anterolateral del muslo. Repetir a los **5 min** si persiste compromiso respiratorio/circulatorio (RCUK 2025; ver [[Anafilaxia en Adultos]]).
   - Si refractario: perfusión de **[[Adrenalina]]** a **5 - 15 µg/min**, **IV**.
   - **Salbutamol**: **2,5 - 5 mg**, **Nebulizado** o 200 µg en cámara espaciadora cada 15 min.
   - Adyuvantes cutáneos: **Dexclorfeniramina** (**5 mg**, **IV**, **cada 6h**), **[[Metilprednisolona]]** (**1-2 mg/kg/24h**, **IV**).

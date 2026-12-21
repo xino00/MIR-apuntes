@@ -1,5 +1,5 @@
 ---
-tags: [plantilla, guardia, pediatría, dosis]
+tags: [plantilla, guardia, pediatria, dosis]
 ---
 
 **Paracetamol (100 mg/ml):**

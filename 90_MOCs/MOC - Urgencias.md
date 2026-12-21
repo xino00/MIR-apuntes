@@ -25,6 +25,7 @@ description: "Hub de urgencias generales: presentaciones sindrómicas transversa
 > - [[MUST - Mareo y Vértigo]]
 > - [[MUST - Agitación Psicomotriz]]
 > - [[MUST - Síndrome Confusional Agudo]]
+> - [[MUST - Déficit Neurológico]]
 
 ---
 
@@ -59,7 +60,7 @@ description: "Hub de urgencias generales: presentaciones sindrómicas transversa
 
 Para urgencias específicas de una especialidad, abrir directamente su MOC:
 
-[[MOC - CARDIOLOGIA]] · [[MOC - NEUMOLOGIA]] · [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]] · [[MOC - DIGESTIVO]] · [[MOC - NEFROLOGIA]] · [[MOC - ENDOCRINO]] · [[MOC - ORL]] · [[MOC - UROLOGIA]] · [[MOC - TRAUMATOLOGIA]] · [[MOC - DERMATOLOGIA]] · [[MOC - PSIQUIATRIA]] · [[MOC - HEMATOLOGIA]] · [[MOC - REUMATOLOGIA]]
+[[MOC - CARDIOLOGIA]] · [[MOC - NEUMOLOGIA]] · [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]] · [[MOC - DIGESTIVO]] · [[MOC - NEFROLOGIA]] · [[MOC - ENDOCRINO]] · [[MOC - ORL]] · [[MOC - UROLOGIA]] · [[MOC - TRAUMATOLOGIA]] · [[MOC - DERMATOLOGIA]] · [[MOC - PSIQUIATRIA]] · [[MOC - HEMATOLOGIA]] · [[MOC - REUMATOLOGIA]] · [[MOC - GINECOLOGIA]]
 
 Adicionalmente: [[MOC - FARMACOS]] (fármacos por clase terapéutica).
 

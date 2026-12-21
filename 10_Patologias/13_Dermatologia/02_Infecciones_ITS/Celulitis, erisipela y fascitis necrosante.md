@@ -155,7 +155,3 @@ Relacionado: [[Infecciones bacterianas y micosis superficiales]] · [[PROA - Inf
 - *Actualización Dermatología 2025 - Recopilación*, cap. 15, pp. PDF 97–99 (fuente secundaria).
 - [CIMA — cefadroxilo 500 mg](https://cima.aemps.es/cima/dochtml/ft/58230/FT_58230.html); [cefalexina 500 mg](https://cima.aemps.es/cima/dochtml/ft/85347/FT_85347.html); [amoxicilina/clavulánico 875/125 mg](https://cima.aemps.es/cima/dochtml/ft/64689/FichaTecnica_64689.html); [clindamicina 300 mg](https://cima.aemps.es/cima/dochtml/ft/81565/FichaTecnica_81565.html).
 - [NICE NG141 — Cellulitis and erysipelas: antimicrobial prescribing](https://www.nice.org.uk/guidance/ng141/chapter/Recommendations) (consulta complementaria; prevalece el PROA local).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Celulitis, erisipela y fascitis necrosante|Celulitis, erisipela y fascitis necrosante]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

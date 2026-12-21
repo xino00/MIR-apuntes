@@ -1,3 +1,7 @@
+---
+tags: [infecciosas, neuro, urgencias, patologia]
+---
+
 # ENCEFALITIS AGUDA DEL ADULTO
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

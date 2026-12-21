@@ -133,7 +133,3 @@ Interpretar en contexto: una anomalía coexistente no demuestra por sí sola cau
 - [Texto completo abierto — European Guideline on Chronic Pruritus 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12529596/).
 - [CIMA — Capsicin 0,75 mg/g crema](https://cima.aemps.es/cima/dochtml/ft/63830/FT_63830.html).
 - *Manual de Diagnóstico y Terapéutica Médica*, Hospital Universitario 12 de Octubre, 2022, cap. 10, pp. 132–147: aproximación morfológica y urgencias; **no contiene un algoritmo específico de prurito crónico generalizado**.
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Prurito generalizado|Prurito generalizado]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

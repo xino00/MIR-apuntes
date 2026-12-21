@@ -75,7 +75,7 @@ last_fact_checked: 2026-04-21
 - **Antibioterapia empírica** (Manual cap. 42 Tabla 8):
   - **Adquirida en la comunidad:** Ceftriaxona **2 g/24 h IV × 5 días** (de elección) · alternativas: Cefotaxima 2 g/12 h IV × 5 d · Ciprofloxacino 400 mg/12 h IV × 2 d → 500 mg/12 h VO × 5 d (no usar si profilaxis previa con quinolonas).
   - **Relacionada con cuidados sanitarios:** Piperacilina-tazobactam 4 g/6-8 h IV × 5-7 d (baja prevalencia MMR) · Meropenem 1 g/8 h IV × 5 d ± daptomicina/vancomicina/linezolid (alta prevalencia MMR o Gram+).
-- **Profilaxis síndrome hepato-renal:** Albúmina 1,5 g/kg/24h IV el día del diagnóstico y 1 g/kg/24h el 3er día en pacientes con Br >4, Cr <1 mg/dl o BUN >30.
+- **Profilaxis síndrome hepato-renal:** Albúmina IV 1,5 g/kg el día 1 (diagnóstico) y 1 g/kg el 3.er día en pacientes con Br >4 mg/dL, Cr >1 mg/dL o BUN >30 mg/dL.
 
 ### Profilaxis PBE (Manual cap. 42 Tabla 9)
 
@@ -145,7 +145,7 @@ Evitar AINEs, diuréticos e IECAs.
 Antibioterapia empírica:
 - Comunitaria: Ceftriaxona 2 g/24 h IV × 5 d (o Cefotaxima 2 g/12 h IV × 5 d; Ciprofloxacino IV→VO × 5 d si alergia betalactámicos).
 - Nosocomial/cuidados sanitarios: Pip-Tazo 4 g/6-8 h IV × 5-7 d; Meropenem 1 g/8 h IV × 5 d ± cobertura Gram+ si alta prevalencia MMR.
-Profilaxis síndrome hepato-renal: Albúmina 1,5 g/kg/24h IV día 0 y 1 g/kg/24h día +3 en Br >4, Cr <1 mg/dl o BUN >30.
+Profilaxis síndrome hepato-renal: Albúmina IV 1,5 g/kg día 1 y 1 g/kg día 3 si Br >4 mg/dL, Cr >1 mg/dL o BUN >30 mg/dL.
 
 **PROFILAXIS PBE** (Manual cap. 42 Tabla 9)
 - **Primaria — HD:** Ceftriaxona 1 g/24 h IV × 7 días.
@@ -155,9 +155,9 @@ Profilaxis síndrome hepato-renal: Albúmina 1,5 g/kg/24h IV día 0 y 1 g/kg/24h
 
 ### PERITONITIS BACTERIANA SECUNDARIA
 Infección del líquido ascítico por perforación visceral o infección intraabdominal.
-Líquido ascítico: >2:
-Glucosa < 50mg/dl
-Proteínas < 1gr/dl
+Líquido ascítico (≥2 criterios de Runyon):
+Glucosa < 50 mg/dL
+Proteínas > 1 g/dL
 LDH > LSN sérico
 CEA > 5 y FA > 240 = perforación.
 Prueba de imagen: TAC urgente

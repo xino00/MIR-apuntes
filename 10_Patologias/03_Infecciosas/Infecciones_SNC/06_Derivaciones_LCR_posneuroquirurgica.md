@@ -1,3 +1,7 @@
+---
+tags: [infecciosas, neuro, patologia]
+---
+
 # INFECCIONES DE DERIVACIONES DE LCR Y MENINGITIS POSNEUROQUIRÚRGICA
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

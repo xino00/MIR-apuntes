@@ -147,7 +147,3 @@ last_fact_checked: 2026-08-02
 - [[Toxicodermias y dermatosis reactivas#DRESS|DRESS]]
 - [[Toxicodermias y dermatosis reactivas#Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica|Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica]]
 - [[Corticoides tópicos]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Eritrodermia|Eritrodermia]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

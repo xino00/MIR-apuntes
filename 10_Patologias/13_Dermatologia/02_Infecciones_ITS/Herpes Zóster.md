@@ -136,7 +136,3 @@ Marco general: [[ITS e infecciones víricas cutáneas]]. La nota reúne el manej
 > **Valoración y destino:** herpes zóster [localizado/complicado/a confirmar]; criterios de manejo ambulatorio o derivación [ ].
 > **Tratamiento:** antiviral elegido, dosis, intervalo y duración [ ], con función renal revisada [ ]; analgesia y cuidados individualizados [ ]. Consultar [[#Tratamiento antiviral actualizado]] y [[#Dolor y cuidado cutáneo]].
 > **Plan:** revisión [ ], instrucciones de transmisión y signos de alarma entregados [ ]. Reconsulta urgente si dolor incontrolable, fiebre/mal estado, nuevas lesiones diseminadas, alteraciones visuales/auditivas, parálisis facial o síntomas neurológicos; ver [[#No perder]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Herpes Zóster|Herpes Zóster]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

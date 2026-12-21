@@ -1,6 +1,6 @@
 ---
 aliases: [Depemokimab, Sompraz, anti-IL5 ultralong]
-tags: [farmaco, biologico, anti-IL5, neumo]
+tags: [farmaco, biologico, anti-il5, neumo]
 ---
 # Depemokimab
 

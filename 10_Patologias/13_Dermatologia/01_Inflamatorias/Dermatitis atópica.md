@@ -258,7 +258,3 @@ Costras o exudado aislados no prueban infección: también aparecen en un brote 
 - [CIMA — mometasona furoato 0,1 % crema](https://cima.aemps.es/cima/dochtml/ft/75807/FichaTecnica_75807.html).
 - [CIMA — Protopic 0,1 %](https://cima.aemps.es/cima/dochtml/ft/02201003/FT_02201003.html) y [Protopic 0,03 %](https://cima.aemps.es/cima/dochtml/ft/02201001/FT_02201001.html).
 - [CIMA — Elidel 10 mg/g](https://cima.aemps.es/cima/dochtml/ft/65029/FT_65029.html).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 04 - Dermatitis atópica|Dermatología 04 - Dermatitis atópica]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

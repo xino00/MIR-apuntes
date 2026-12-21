@@ -205,7 +205,3 @@ last_fact_checked: 2026-08-02
 - [NICE NG14 — evaluación y manejo del melanoma](https://www.nice.org.uk/guidance/ng14/chapter/recommendations).
 - [British Association of Dermatologists — guía de carcinoma epidermoide cutáneo (2020)](https://academic.oup.com/bjd/article/184/3/401/6702204).
 - [[Queratosis actínicas]] · [[Lesiones cutáneas benignas]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 06 - Melanoma y cáncer cutáneo no melanoma|Dermatología 06 - Melanoma y cáncer cutáneo no melanoma]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -57,9 +57,11 @@ tags: [moc]
 > - [[06a - Pediatría Dosis|Pediatría Dosis]]
 > - [[07 - Plantillas COT|Plantillas COT]]
 > - [[08 - Trauma COT Unión|Trauma COT Unión]]
+> - [[09 - Evolutivo Planta|Evolutivo Planta]]
+> - [[10 - Nota Ingreso Planta|Nota Ingreso Planta]]
+> - [[11 - Informe Alta|Informe Alta]]
 
 ### 📝 Mi Residencia
 - [[Perlas y errores]]
-- [[Checklist - Manual 12 Octubre]]
 
 ---

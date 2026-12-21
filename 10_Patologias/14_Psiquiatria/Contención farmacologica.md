@@ -1,3 +1,7 @@
-![[PHOTO-2026-12-02-11-02-58.jpg]]
+---
+tags: [psiquiatria, urgencias, patologia]
+---
 
-![[IMG-20261202-WA0022.jpg]]
+![[contencion-farmacologica-1.jpg]]
+
+![[contencion-farmacologica-2.jpg]]

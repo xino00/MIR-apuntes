@@ -1,3 +1,7 @@
+---
+tags: [neuro, patologia, procedimientos]
+---
+
 # COMPLICACIONES DE LA PUNCIÓN LUMBAR EN EL ADULTO
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

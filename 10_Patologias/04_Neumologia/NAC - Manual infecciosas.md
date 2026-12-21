@@ -1,4 +1,8 @@
-![[Pasted image 20260920130501.png]]
+---
+tags: [neumo, infecciosas, urgencias, patologia]
+---
+
+![[nac-manual-infecciosas.png]]
 ## Tratamiento
 
 A la hora de establecer el tratamiento empírico es necesario tener en cuenta una serie de premisas:

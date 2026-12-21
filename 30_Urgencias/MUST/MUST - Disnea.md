@@ -147,7 +147,7 @@ Soporte: oxígeno con objetivo SpO2 93-95% en el asma; 88-92% en el EPOC retened
 - SULFATO DE MAGNESIO en crisis GRAVE que no responde al tratamiento inicial: 2 g IV en 20 minutos, dosis única (potente relajante del músculo liso bronquial). Indicado sobre todo en el asma grave; razonable en EPOC grave refractario.
 - ANTIBIÓTICO EN EPOC (criterios de Anthonisen ≥2 incluyendo purulencia, o cultivo de esputo previo positivo, o si precisa ventilación mecánica): durante 5 días.
   → Leve/moderada sin comorbilidad: amoxicilina/clavulánico 500/125 mg/8 h × 5 días.
-  → Moderada con comorbilidad o grave: amoxicilina/clavulánico 875/125 mg/8 h o levofloxacino 500 mg/24 h × 5-7 días.
+  → Moderada con comorbilidad o grave: amoxicilina/clavulánico 500/125 mg/8 h o levofloxacino 500 mg/24 h × 5-7 días.
   → Riesgo de Pseudomonas (FEV1 <30%, bronquiectasias, ingresos repetidos, antibióticos frecuentes, intubación previa): ciprofloxacino 750 mg/12 h × 7-10 días.
   → Alergia a betalactámicos: azitromicina 500 mg/24 h × 3 días o levofloxacino.
 - VMNI (BiPAP) precoz si insuficiencia respiratoria hipercápnica con acidosis (pH ≤7,35 y PaCO2 ≥45) pese a tratamiento médico — avisa al adjunto y aplica los parámetros de arriba. No retrasarla.
@@ -186,7 +186,7 @@ D. ANAFILAXIA (disnea con urticaria/angioedema, estridor o hipotensión tras un 
   → Corticoide: metilprednisolona 1-2 mg/kg IV (luego 1-2 mg/kg/24 h en 3-4 dosis) o hidrocortisona 200 mg IV lenta (inicio teóricamente más rápido, sin relevancia clínica demostrada). Coadyuvante: nunca antes ni en lugar de la adrenalina.
   → Salbutamol nebulizado 2,5-5 mg si broncoespasmo asociado.
 - BETABLOQUEADOS resistentes a adrenalina: glucagón 1-2 mg IV (máx. 5 mg), repetir a los 5 min o perfusión 5-15 µg/min.
-- REFRACTARIA (≥2 dosis IM sin respuesta): perfusión IV de adrenalina (1 mg en 100 ml SSF = 10 µg/ml; inicio 0,5-1 ml/kg/h ≈ 30-100 ml/h, con la mínima dosis eficaz, máximo 6 ml/kg/h — protocolo FJD/GALAXIA) en medio monitorizado, idealmente en UCI + vasopresores (noradrenalina o dopamina) si hipotensión persistente. Avisa a UCI. Es box vital.
+- REFRACTARIA (≥2 dosis IM sin respuesta): perfusión IV de adrenalina (1 mL de adrenalina 1 mg/mL + 99 mL de SSF 0,9%, volumen final 100 mL = 10 µg/mL; inicio 0,5-1 mL/kg/h calculado por peso real —p. ej. 70 kg = 35-70 mL/h; no usar rango fijo—, vía dedicada, con la mínima dosis eficaz, máximo 6 mL/kg/h) en medio monitorizado, idealmente en UCI + segundo vasopresor según protocolo UCI si hipotensión persistente. Avisa a UCI. Es box vital.
 - Observación 6-8 h desde que el paciente quede asintomático (más prolongada si la reacción fue grave, refractaria o bifásica — protocolo FJD/GALAXIA). Al alta: autoinyector de adrenalina (0,3 mg si 30-60 kg; 0,5 mg si >60 kg) + antihistamínico de nueva generación y corticoide 3 días + evitación del alérgeno y su familia + derivación a Alergología.
 
 E. NEUMONÍA (NAC)

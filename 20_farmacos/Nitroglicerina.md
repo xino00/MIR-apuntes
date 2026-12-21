@@ -19,8 +19,8 @@ Potente vasodilatador mediado por donación de óxido nítrico (NO). Relaja el m
 
 ## 3. Contraindicaciones y Precauciones
 
-- **Hemodinámicas:** Hipotensión severa (TAS <90 mmHg), [[Shock]] cardiogénico, hipovolemia franca, o **Infarto Franco del Ventrículo Derecho** (un corazón que depende de alta precarga derecha para sobrevivir; poner nitratos colapsa súbitamente el gasto cardíaco).
-- **Interacciones Peligrosas e Interacciones Medicamentosas:** **Contraindicación Absoluta** del uso simultáneo en las últimas 24-48 horas con inhibidores de la fosfodiesterasa-5 (PDE5) (como el *Sildenafilo* o *Tadalafilo*), debido al altísimo y documentado riesgo de desencadenar una hipotensión refractaria intratable y letal.
+- **Hemodinámicas:** Hipotensión severa (TAS <90 mmHg), [[Shock]] cardiogénico, hipovolemia franca, **estenosis aórtica severa** o **Infarto del Ventrículo Derecho** (dependientes de precarga; los nitratos colapsan el gasto cardíaco).
+- **Interacciones Peligrosas:** **Contraindicación Absoluta** con inhibidores de la fosfodiesterasa-5 (iPDE5): **sildenafilo** o **vardenafilo** en las últimas **24 h**, **tadalafilo** en las últimas **48 h** y **avanafilo** en las últimas **12 h** (riesgo de hipotensión refractaria letal).
 - **Neurológicas:** Estricta precaución en pacientes que requieran soporte neurocrítico, pues produce vasodilatación intracraneal e incrementa la Hipertensión Intracraneal.
 
 ## 4. Reacciones Adversas (RAM) Frecuentes
@@ -33,8 +33,8 @@ Potente vasodilatador mediado por donación de óxido nítrico (NO). Relaja el m
 
 - **Vía Sublingual (Aerosol/Comprimidos):** Dosis aguda para angina/EAP. **0.4 mg a 0.8 mg (1-2 puffs)** administrados debajo de la lengua. Reevaluar PA antes de cada dosis repetida (máximo 3 dosis en 15 minutos).
 - **Perfusión IV Continua (Urgencias/UCI):** 
-  - Inicio habitual en 5 a 10 mcg/minuto o 0.25 a 0.5 mg/hora.
-  - Titulación progresiva incrementando 5-10 mcg cada 5 minutos hasta control del dolor, reducción de cifras tensionales o caída inaceptable de la presión arterial. (Rango 5 - 200 mcg/min).
+  - Inicio habitual en **5 a 10 µg/min (0,3 a 0,6 mg/h)** (dilución práctica: 25 mg en 250 mL de SG 5% o SSF = 100 µg/mL; si restricción de volumen: 50 mg en 250 mL).
+  - Titulación progresiva incrementando 5–10 µg/min cada 5 minutos hasta control del dolor, reducción de TA o caída inaceptable de la PA (rango habitual: **5–200 µg/min**; en EAP/SCA suele iniciarse en 10 µg/min).
 - **Parches Transdérmicos (Mantenimiento):** 5 a 15 mg aplicados en la piel. Impepinable retirarlos por la noche ("ventana libre de nitratos" de 8-12 horas diarias) para evitar tolerancia.
 
 ## 🔗 Relacionados

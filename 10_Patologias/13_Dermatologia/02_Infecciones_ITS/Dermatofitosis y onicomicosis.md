@@ -182,7 +182,3 @@ En adulto, tras revisar diagnóstico, muestra, adherencia y reservorios, CIMA re
 
 
 - [CIMA — miconazol 20 mg/g + hidrocortisona 10 mg/g](https://cima.aemps.es/cima/dochtml/ft/52664/FT_52664.html), §4.1–4.5 (candidiasis cutánea inflamatoria).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatofitosis y onicomicosis|Dermatofitosis y onicomicosis]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

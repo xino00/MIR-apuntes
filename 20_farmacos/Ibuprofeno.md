@@ -1,6 +1,6 @@
 ---
 aliases: [Ibuprofeno, Nurofen, Espidifen, Dalsy, Bexistar]
-tags: [farmaco, analgesico, AINE, urgencias, reuma]
+tags: [farmaco, analgesico, aine, urgencias, reuma]
 ---
 # Ibuprofeno
 

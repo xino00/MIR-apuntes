@@ -1,6 +1,6 @@
 ---
 aliases: [Rituximab, Mabthera, Rixathon]
-tags: [farmaco, biologico, antiCD20, reuma, oncologia]
+tags: [farmaco, biologico, anticd20, reuma, oncologia]
 ---
 # Rituximab
 

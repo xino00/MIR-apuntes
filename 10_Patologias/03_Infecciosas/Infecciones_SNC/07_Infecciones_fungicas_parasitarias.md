@@ -1,3 +1,7 @@
+---
+tags: [infecciosas, neuro, patologia]
+---
+
 # INFECCIONES FÚNGICAS Y PARASITARIAS DEL SISTEMA NERVIOSO CENTRAL
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

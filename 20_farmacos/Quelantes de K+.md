@@ -38,10 +38,10 @@ Todos son **resinas o cristales no absorbibles** que intercambian K⁺ en la luz
 | **Dosis mantenimiento** | 15 g/día | **8,4 g/día** inicial; titular hasta 25,2 g/día si necesario | **5-10 g/día** (cada 2 días también válido) |
 | **Inicio acción** | 6-12 h | ~7 h | **1-2 h** |
 | **Duración efecto** | ~6 h tras dosis | 24 h (única dosis) | 24 h |
-| **Contraindicaciones** | Obstrucción intestinal, íleo, hipomotilidad | Obstrucción GI grave; evitar con sorbitol (riesgo necrosis colónica — contraindicado) | Obstrucción GI grave |
+| **Contraindicaciones** | Obstrucción intestinal, íleo, hipomotilidad; **evitar con sorbitol (riesgo de necrosis colónica — contraindicado)** | Obstrucción GI grave | Obstrucción GI grave |
 | **RAM principales** | **Estreñimiento severo** (muy frecuente), necrosis colónica (raro pero grave), sobrecarga Na⁺/Ca²⁺ | Estreñimiento, diarrea, hipomagnesemia, flatulencia | **Edema** (2-6 %), estreñimiento leve, hipopotasemia |
 | **Aporte Na⁺** | ~100 mg Na⁺ por gramo (Resinsodio) | Mínimo | **~400 mg Na⁺ por 10 g** |
-| **Interacciones** | Absorción de fármacos orales concomitantes | **Separar ≥ 3 h** de otros fármacos orales (especialmente levotiroxina, ciprofloxacino, quinidina, metformina) | Similar precaución de separación |
+| **Interacciones** | Separar de otros fármacos orales (≥ 3 h) | **Separar ≥ 3 h** de otros fármacos orales (FT Veltassa: levotiroxina, ciprofloxacino, quinidina, metformina) | **Separar ≥ 2 h** de fármacos cuya absorción depende del pH gástrico (FT Lokelma) |
 | **Duración recomendada** | Aguda o pulsos cortos; cronificar difícil | **Crónico** — bien tolerado meses/años | Agudo y **crónico** |
 | **Coste en España** | Muy bajo | Alto (financiación restringida) | Alto (financiación restringida) |
 | **Ensayos pivote** | Uso histórico; evidencia limitada | **OPAL-HK**, **AMBER**, **DIAMOND** | **HARMONIZE**, **ZS-003**, **ZS-004** |
@@ -92,7 +92,7 @@ Siempre en el contexto de **tratamiento integral de la hiperK aguda**:
 |---|---|---|
 | **Hiperpotasemia aguda leve-moderada** | No indicado (inicio lento) | **10 g / 8 h × 48 h** → pasar a mantenimiento |
 | **Mantenimiento crónico** | **8,4 g / 24 h** inicial; titular ± 8,4 g cada 1 semana según K⁺; máx 25,2 g / 24 h | **5 g / 24 h** inicial; rango 5-10 g / 24 h |
-| **Intervalo mínimo con otros fármacos orales** | **≥ 3 h** | **≥ 3 h** (levotiroxina, ciprofloxacino, etc.) |
+| **Intervalo mínimo con otros fármacos orales** | **≥ 3 h** (FT Veltassa) | **≥ 2 h** para fármacos dependientes de pH gástrico (FT Lokelma) |
 | **Con alimentos** | Sí, con las comidas | Indiferente |
 
 ## 7. Contraindicaciones y Precauciones
@@ -101,7 +101,7 @@ Siempre en el contexto de **tratamiento integral de la hiperK aguda**:
 - **Obstrucción intestinal conocida** o íleo.
 - Hipersensibilidad al fármaco o excipientes.
 - Resinsodio + sorbitol (riesgo necrosis colónica) → **evitar combinación**.
-- Hiposensibilidad GI severa.
+- Hipersensibilidad GI severa.
 
 ### Precauciones específicas
 - **Patiromer**: vigilar **magnesio sérico** (hipoMg en 5-10 %). Ajustar laxantes (suave estreñimiento frecuente).
@@ -109,7 +109,7 @@ Siempre en el contexto de **tratamiento integral de la hiperK aguda**:
 - **Resinas clásicas**: estreñimiento muy frecuente → laxante concomitante. Nunca con sorbitol.
 
 ### Interacciones (todas las clases)
-**Separar la toma del quelante ≥ 3 horas** de otros fármacos orales para evitar adsorción e interferencia con absorción:
+**Separar la toma del quelante** de otros fármacos orales (**≥ 3 h** para patiromer y resinas clásicas; **≥ 2 h** para ciclosilicato de sodio y zirconio con fármacos dependientes de pH gástrico):
 - Levotiroxina, quinidina, ciprofloxacino, metformina, litio, fenitoína.
 - Menor efecto confirmado para: IECA, ARA-II (poca interferencia en práctica, pero recomendado separar).
 

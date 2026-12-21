@@ -40,6 +40,8 @@ last_fact_checked: 2026-04-21
 - Puede aplicar en la región anal Aloe Vera tantas veces como necesite.
 - Si empeoramiento o nueva sintomatología, acudir de nuevo a Urgencias.
 - Control por su Médico de Atención Primaria.
+Y
+
 
 **Recomendaciones:**
 - Evitar uso de papel higiénico, usar toallitas húmedas o preferiblemente agua y jabón y secar cuidadosamente.

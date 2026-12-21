@@ -1,6 +1,6 @@
 ---
 aliases: [Semaglutida, Ozempic, Wegovy, Rybelsus, arGLP-1]
-tags: [farmaco, endocrino, cardio, arGLP1, DM2, obesidad]
+tags: [farmaco, endocrino, cardio, arglp1, dm2, obesidad]
 ---
 # Semaglutida
 

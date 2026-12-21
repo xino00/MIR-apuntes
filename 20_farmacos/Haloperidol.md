@@ -30,15 +30,16 @@ Antipsicótico típico (primera generación). Butirofenona. Antagonista dopamin�
 
 ## Posología
 
-### Agitación psicomotriz (Manual H12O)
+### Agitación psicomotriz (CIMA AEMPS · Haloperidol inyectable)
 
-| Vía | Dosis inicial | Dosis máxima/24 h |
-|---|---|---|
-| **Oral** | 5 mg | 100 mg |
-| **Subcutánea** | 5 mg | 100 mg |
-| **Intravenosa** | 5 mg | 100 mg |
+| Vía | Dosis inicial | Dosis máxima/24 h | Observaciones |
+|---|---|---|---|
+| **Intramuscular (IM, autorizada CIMA)** | 5 mg | **20 mg/día** *(habitualmente ≤15 mg/d)* | Repetible cada 1 h si precisa |
+| **Oral (VO)** | 2–5 mg | **20 mg/día** | Preferir VO si el paciente colabora |
+| **Intravenosa (IV — *off-label*)** | 2–5 mg | **No autorizada en FT CIMA** | Solo uso hospitalario excepcional con **monitorización ECG continua (QTc/torsades)** |
+| **Delirium / anciano** | 0,5–1 mg VO (o 0,5 mg IM) | **2–5 mg/día** | Mínima dosis eficaz; vigilar QTc y extrapiramidalismo |
 
-Esperar al menos **1 hora** antes de repetir la dosis.
+Esperar al menos **1 hora** antes de repetir la dosis en agitación psiquiátrica.
 
 ### Delirium tremens — adyuvante a BDZ (NEJM)
 
@@ -70,6 +71,7 @@ Esperar al menos **1 hora** antes de repetir la dosis.
 | Situación | Recomendación |
 |---|---|
 | **Demencia por cuerpos de Lewy** | Contraindicado (hipersensibilidad a antipsicóticos) |
+| **Enfermedad de Parkinson** | Contraindicado (empeoramiento grave del parkinsonismo) |
 | Insuficiencia renal | Ajustar dosis |
 | Insuficiencia hepática | Ajustar dosis |
 | Trastorno respiratorio | Precaución |

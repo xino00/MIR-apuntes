@@ -1,6 +1,6 @@
 ---
 aliases: [Propofol, Diprivan, Critifol]
-tags: [farmaco, anestesia, sedante, urgencias, UCI]
+tags: [farmaco, anestesia, sedante, urgencias, uci]
 ---
 # Propofol
 

@@ -241,7 +241,3 @@ Una erupción puede ser la primera pista de enfermedad endocrina, renal, hepáti
 - [[EAS - 1. Sospecha Clínica y Manifestaciones Extraarticulares]]
 - [[Lupus (LES) - 1. Diagnóstico y Clínica#2. Piel y Mucosas (80% - Alta especificidad)|Lupus: piel y mucosas]]
 - [[Lesiones cutáneas en el paciente oncohematológico]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 12 - Manifestaciones cutáneas de enfermedades sistémicas|Dermatología 12 - Manifestaciones cutáneas de enfermedades sistémicas]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -66,7 +66,7 @@ SIGNOS MENÍNGEOS
 - Rigidez de nuca, Kernig y Brudzinski. Su ausencia NO descarta meningitis en el anciano o el inmunodeprimido.
 
 DIRIGIDA
-- Articulaciones (artritis séptica), exploración de partes blandas buscando dolor desproporcionado o crepitación, y según el caso tacto rectal y exploración genital/prostática.
+- Articulaciones (artritis séptica), exploración de partes blandas buscando dolor desproporcionado o crepitación, y según el caso tacto rectal y exploración genital/prostática (CONTRAINDICADO el tacto rectal en neutropenia febril por riesgo de bacteriemia por translocación).
 - Revisa los puntos de inserción de cualquier catéter, sonda o prótesis.
 
 
@@ -165,7 +165,7 @@ Si tras anamnesis, exploración y pruebas no hay foco, cubre de forma empírica 
 - Tras carga inicial, perfusión extendida/continua de los betalactámicos de vida media corta (pip-tazo, carbapenems) — recomendación fuerte SSC 2026 (BLING III). [VAULT: Sepsis Antiinfecciosos]
 
 G. NEUTROPÉNICO FEBRIL
-Neutropenia (<500/mm³, o <1.000 en descenso) + fiebre = urgencia. Betalactámico ANTIPSEUDOMÓNICO en la primera hora, sin esperar a más pruebas. [VAULT: Sepsis y Shock Séptico]
+Neutropenia (<500/mm³, o <1.000 en descenso) + fiebre = urgencia (tacto rectal CONTRAINDICADO). Betalactámico ANTIPSEUDOMÓNICO en la primera hora, sin esperar a más pruebas. [VAULT: Sepsis y Shock Séptico]
 - 1ª línea (monoterapia): CEFEPIME 2 g IV/8 h o PIPERACILINA-TAZOBACTAM 4/0,5 g IV/6 h (perfusión extendida) o MEROPENEM 1-2 g IV/8 h. [VAULT: Sepsis y Shock Séptico; dosis en PROA Betalactámicos]
 - Añadir VANCOMICINA 15-20 mg/kg IV/8-12 h (o daptomicina/linezolid) SOLO si: inestabilidad/shock, sospecha de infección de catéter, mucositis grave, colonización por SARM o infección de piel y partes blandas. No de rutina. [GUÍA: estándar neutropenia febril; coherente con cobertura dirigida de grampositivos del vault]
 - ALERGIA a betalactámicos (anafilaxia): aztreonam 2 g/8 h + vancomicina, ± amikacina (cubre gramnegativos y Pseudomonas sin betalactámico). [VAULT: PROA Betalactámicos — aztreonam en alergia a betalactámicos]

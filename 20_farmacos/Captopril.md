@@ -1,6 +1,6 @@
 ---
 aliases: [Captopril, Capoten]
-tags: [farmaco, IECA, cardio, hta]
+tags: [farmaco, ieca, cardio, hta]
 ---
 # Captopril
 

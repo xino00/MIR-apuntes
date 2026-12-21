@@ -239,7 +239,3 @@ Fuente: EADV, guía de pénfigo 2020, p. **1904**, apartados *Histopathology* y 
 - [[Urgencias dermatológicas por morfología]]
 - [[Toxicodermias y dermatosis reactivas]]
 - [[Toxicodermias y dermatosis reactivas#Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica|Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 11 - Enfermedades ampollares|Dermatología 11 - Enfermedades ampollares]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -1,6 +1,6 @@
 ---
 aliases: [Adrenalina, Epinefrina]
-tags: [farmaco, vasopresor, inotropico, urgencias, RCP]
+tags: [farmaco, vasopresor, inotropico, urgencias, rcp]
 ---
 # Adrenalina
 
@@ -33,7 +33,7 @@ Es la droga de la emergencia vital inmediata por excelencia:
 ## 5. Posología y Administración
 
 - **Soporte Vital Avanzado (Parada Cardíaca):** 
-  - **1 mg** en bolo lento Intravenoso (IV) puro (1 ampolla de 1:1,000 suele traer 1 mg) administrado **cada 3 a 5 minutos** tras el tercer choque en ritmos desfibrilables o lo antes posible en PEA/Asistolia.
+  - **1 mg IV** (1 ampolla 1:1.000 = 1 mg/1 mL diluida en 9 mL SSF = dilución 1:10.000, o jeringa precargada 1:10.000, seguida de lavado con 20 mL SSF) administrado **cada 3 a 5 minutos** tras el tercer choque en ritmos desfibrilables o lo antes posible en AESP/Asistolia. *(Nunca administrar bolos IV de 1 mg en pacientes con pulso: riesgo de arritmia/isquemia letal.)*
 - **Anafilaxia / [[Shock]] Anafiláctico severo:** 
   - **Tratamiento inicial por vía intramuscular (IM)**. La refractariedad puede requerir [[Anafilaxia en Adultos#4.5 Anafilaxia REFRACTARIA|perfusión IV por un equipo experto]]. 
   - **Dosis adultos:** 0.3 a 0.5 mg inyectados profundamente en la cara anterolateral del muslo (tercio medio). Repetible a los **5 minutos** si persiste compromiso respiratorio/circulatorio (RCUK 2025; ver [[Anafilaxia en Adultos#4.2 PRIMERA LÍNEA: Adrenalina IM|nota de Anafilaxia y fuentes]]).
@@ -45,4 +45,4 @@ Es la droga de la emergencia vital inmediata por excelencia:
 - [[Shock]]
 
 > [!info] Revisión limitada — 14-10-2026
-> Aclarada la vía inicial y la excepción de perfusión en anafilaxia refractaria, con el intervalo IM concordante y enlace reparado. Esta intervención no revalida las restantes indicaciones o dosis de la ficha. [[95_Apoyo/Revision Anafilaxia 2026-10-14/Registro de revisión|Registro y fuentes]].
+> Aclarada la vía inicial y la excepción de perfusión en anafilaxia refractaria, con el intervalo IM concordante y enlace reparado. Esta intervención no revalida las restantes indicaciones o dosis de la ficha.

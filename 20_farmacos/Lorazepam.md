@@ -43,7 +43,7 @@ Benzodiazepina de acción **corta** (semivida 6-8 h). Modulador alostérico posi
 | Pauta | Régimen |
 |---|---|
 | **Régimen 1** | 8 mg IV, IM o VO cada 15 min según necesidad. Tras 16 mg, si el delirium persiste grave, administrar bolo de 8 mg IV. Después 10-30 mg/h |
-| **Régimen 2** | 1-4 mg IV cada 5-15 min según necesidad. Alternativa: 1-40 mg IM cada 30-60 min |
+| **Régimen 2** | 1-4 mg IV cada 5-15 min según necesidad. Alternativa: 1-4 mg IM cada 30-60 min (monitorización respiratoria estrecha) |
 
 Continuar la dosificación cada hora según necesidad para mantener somnolencia.
 

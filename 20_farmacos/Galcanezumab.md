@@ -1,6 +1,6 @@
 ---
 aliases: [Galcanezumab, Emgality]
-tags: [farmaco, anti-CGRP, neuro, cefalea, migrana, profilaxis]
+tags: [farmaco, anti-cgrp, neuro, cefalea, migrana, profilaxis]
 ---
 # Galcanezumab
 

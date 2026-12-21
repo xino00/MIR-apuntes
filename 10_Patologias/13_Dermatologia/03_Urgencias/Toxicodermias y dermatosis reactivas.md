@@ -832,7 +832,3 @@ El curso enumeraba sin desarrollar la clasificación de Gell y Coombs, el eritem
 
 > [!warning] Material del curso pendiente — no usar como recomendación
 > **NO VERIFICABLE** con los originales consultados: el porcentaje «10%» de eritema multiforme por fármacos. La AAFP 2006 solo cuantifica el VHS (más del 50 %) y la Recopilación dice únicamente que los fármacos son una causa menos frecuente. El umbral «80–90%» para eritrodermia se conserva únicamente en el original del curso; consultar [[Eritrodermia]]. Las pruebas epicutáneas pertenecen al estudio diferido especializado, no a la fase aguda de una SCAR.
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 14 - Toxicodermias y dermatosis reactivas|Dermatología 14 - Toxicodermias y dermatosis reactivas]] · [[95_Apoyo/Archivo Dermatología/Originales/Original - DRESS|DRESS]] · [[95_Apoyo/Archivo Dermatología/Originales/Original - Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica|Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica]] · [[95_Apoyo/Archivo Dermatología/Originales/Original - TOXICODERMIAS|TOXICODERMIAS]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

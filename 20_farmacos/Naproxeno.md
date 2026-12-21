@@ -1,6 +1,6 @@
 ---
 aliases: [Naproxeno, Naprosyn, Antalgin]
-tags: [farmaco, analgesico, AINE, reuma]
+tags: [farmaco, analgesico, aine, reuma]
 ---
 # Naproxeno
 

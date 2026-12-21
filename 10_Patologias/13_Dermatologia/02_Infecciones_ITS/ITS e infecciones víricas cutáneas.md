@@ -362,7 +362,3 @@ Para cuadros específicos: [[Herpes Zóster]] y [[Sarna - Escabiosis]].
 - [CIMA — Benzetacil 2.400.000 UI](https://cima.aemps.es/cima/dochtml/ft/22295/FT_22295.html); [ceftriaxona 500 mg IM](https://cima.aemps.es/cima/dochtml/ft/62640/FT_62640.html); [doxiciclina 100 mg](https://cima.aemps.es/cima/dochtml/ft/50404/FichaTecnica_50404.html).
 - [CIMA — imiquimod 50 mg/g](https://cima.aemps.es/cima/dochtml/ft/78406/FT_78406.html); [podofilotoxina 5 mg/ml](https://cima.aemps.es/cima/dochtml/ft/58844/FichaTecnica_58844.html).
 - [CIMA — fichas técnicas oficiales](https://cima.aemps.es/cima/publico/home.html).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 16 - ITS e infecciones víricas cutáneas|Dermatología 16 - ITS e infecciones víricas cutáneas]] · [[95_Apoyo/Archivo Dermatología/Originales/Original - ITS|ITS]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -248,7 +248,3 @@ Primero decidir **cicatricial o no cicatricial**; después, si el patrón es loc
 - [AEMPS — recomendaciones para minimizar el riesgo de ideación suicida con finasterida, 2025](https://www.aemps.gob.es/informa/la-aemps-informa-de-las-nuevas-recomendaciones-para-minimizar-el-riesgo-de-ideacion-suicida-en-pacientes-tratados-con-finasterida/).
 - [CIMA — Aloxidil 50 mg/mL](https://cima.aemps.es/cima/dochtml/ft/66953/FichaTecnica_66953.html).
 - [CIMA — Finasterida IFC 1 mg](https://cima.aemps.es/cima/dochtml/ft/70731/FichaTecnica_70731.html).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 05 - Alopecias|Dermatología 05 - Alopecias]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

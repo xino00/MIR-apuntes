@@ -754,7 +754,3 @@ Prevalece la normativa de la comunidad autónoma y del servicio de prevención.
 [^mccrindle]: McCrindle BW, et al. Diagnosis, treatment, and long-term management of Kawasaki disease: a scientific statement for health professionals from the American Heart Association. _Circulation_. 2017;135:e927-99.
 
 [^idsa]: Shulman ST, et al. Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the IDSA. _Clin Infect Dis_. 2012;55:e86-102.
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - VIRUS|VIRUS]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -1,6 +1,6 @@
 ---
 aliases: [Dexketoprofeno, Enantyum, Adolquir]
-tags: [farmaco, analgesico, AINE, urgencias]
+tags: [farmaco, analgesico, aine, urgencias]
 ---
 # Dexketoprofeno
 

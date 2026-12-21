@@ -27,6 +27,8 @@ Mecanismo de acción multimodal:
 - **Embarazo:** **Contraindicación absoluta en mujeres fértiles salvo que no existan alternativas** (ficha técnica AEMPS revisada 2018). El valproato produce síndrome fetal (malformaciones físicas + trastornos del neurodesarrollo en el 30-40% de los expuestos). **Programa de prevención de embarazos obligatorio (PPE).**
 - **Hepatopatía / Pancreatitis:** Hepatotoxicidad idiosincrásica fatal en niños < 2 años.
 - **Defectos del ciclo de la urea:** Contraindicación absoluta (hiperamonemia fatal).
+- **Enfermedades mitocondriales / mutación POLG y porfiria hepática:** Contraindicación absoluta (riesgo de fallo hepático agudo fulminante).
+- **⚠️ Interacción crítica con carbapenémicos (meropenem, ertapenem, imipenem):** Reducen drásticamente (60–100 %) los niveles séricos de valproato en 24–48 h con alto riesgo de crisis/estatus epiléptico; **evitar la asociación** (elegir otro antibiótico o cambiar/añadir antiepiléptico).
 
 ## 4. Reacciones Adversas (RAM) Frecuentes
 
@@ -44,8 +46,10 @@ Mecanismo de acción multimodal:
   - Niveles plasmáticos terapéuticos: **50-100 µg/mL**.
 - **Fase Maníaca Aguda / TB (VO):**
   - 500-1500 mg/día. Guiar por niveles (50-125 µg/mL).
-- **Crisis Epiléptica Urgente (IV):**
-  - Bolo IV: **15 mg/kg** lento (≥ 10 min); mantenimiento: 1 mg/kg/hora.
+- **Estatus Epiléptico (2.ª línea IV — guías ESETT / AES / SEN):**
+  - Carga IV: **40 mg/kg IV (máx. 3.000 mg)** en 10 min (evitar en hepatopatía, embarazo y mitocondriopatías).
+- **Inicio IV en crisis / sustitución temporal (FT CIMA Depakine IV):**
+  - Bolo IV lento: **15 mg/kg** (en 3–5 min / ≥10 min), seguido de mantenimiento **1 mg/kg/h** (hasta 25 mg/kg/día).
 
 ## 6. Perlas Clínicas 💡
 

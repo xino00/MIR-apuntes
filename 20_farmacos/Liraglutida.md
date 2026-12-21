@@ -1,6 +1,6 @@
 ---
 aliases: [Liraglutida, Victoza, Saxenda]
-tags: [farmaco, endocrino, cardio, arGLP1, DM2, obesidad]
+tags: [farmaco, endocrino, cardio, arglp1, dm2, obesidad]
 ---
 # Liraglutida
 

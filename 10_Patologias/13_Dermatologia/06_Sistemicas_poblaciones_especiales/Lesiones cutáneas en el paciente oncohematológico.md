@@ -124,7 +124,3 @@ Como cierre operativo, dejar por escrito quién revisará cultivos/biopsia, cont
 [^ebmt54]: Ayuk F, Savani BN. *Skin, Hair, and Musculoskeletal Complications*, cap. 54, §54.1, pp. 489-490. *The EBMT Handbook*, 8.ª ed., 2024. [PDF oficial](https://www.ebmt.org/sites/default/files/2024-04/978-3-031-44080-9.pdf#page=495).
 
 [[MOC - DERMATOLOGIA]] · [[Neutropenia Febril]] · [[Manifestaciones cutáneas de enfermedades sistémicas]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Pacientes Onco-hematológicos|Pacientes Onco-hematológicos]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

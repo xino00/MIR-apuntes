@@ -86,7 +86,3 @@ El [[MOC - DERMATOLOGIA]] reúne todas las notas activas en las siete subcarpeta
 - *Manual de Diagnóstico y Terapéutica Médica*, Hospital Universitario 12 de Octubre, 2022, cap. 10, pp. 132–147.
 - [CIMA — fichas técnicas oficiales de la AEMPS](https://cima.aemps.es/cima/publico/home.html).
 - Las guías oficiales específicas se detallan en cada nota temática.
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología - Guía Práctica AP y Guardia|Dermatología - Guía Práctica AP y Guardia]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -267,7 +267,3 @@ Utilizar [[Celulitis, erisipela y fascitis necrosante#Texto breve de alta]] y [[
 - *Manual de Diagnóstico y Terapéutica Médica. Hospital Universitario 12 de Octubre*, 9.ª ed. (2022), cap. 70, pp. impresas 1040–1048.
 
 - *Manual de Diagnóstico y Terapéutica Médica*, 12 de Octubre (2022), p. impresa 1220 / PDF 1236, §3.4.2 (rickettsiosis).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 15 - Infecciones bacterianas y micosis superficiales|Dermatología 15 - Infecciones bacterianas y micosis superficiales]] · [[95_Apoyo/Archivo Dermatología/Originales/Original - Infecciosas en dermatología|Infecciosas en dermatología]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

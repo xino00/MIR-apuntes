@@ -78,7 +78,3 @@ Nódulo rojizo o violáceo, habitualmente indoloro, en mejilla o párpado. Puede
 
 [^gafi]: Hasbún Z C et al. *Idiopathic Facial Aseptic Granuloma: Updated Review of Diagnostic and Therapeutic Difficulties*. Actas Dermosifiliogr. 2019;110:637-641, especialmente pp. 638-640. [Original de la revista de la AEDV](https://www.actasdermo.org/index.php?p=revista&pii=S1578219019302367&tipo=pdf-simple).
 [^aep]: AEP/SEIP. *Infecciones de piel y partes blandas*, protocolos actualizados en 2022, §10.1, pp. 279-280 (páginas 9-10 del PDF). [Original](https://static.aeped.es/17_infecciones_piel_f3854a881d.pdf).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Lesiones derma-Pediatría|Lesiones derma-Pediatría]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

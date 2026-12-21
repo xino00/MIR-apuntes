@@ -1,6 +1,6 @@
 ---
 aliases: [Inclisirán, Inclisiran, Leqvio, siRNA PCSK9, PCSK9 siRNA, RNA pequeño interferente PCSK9]
-tags: [farmaco, hipolipemiante, siRNA, cardio]
+tags: [farmaco, hipolipemiante, sirna, cardio]
 fuente: "AHA/ACC 2026 Dyslipidemia Guideline §4.2.1.2 (pp 24-26) — Tabla 5 + ORION-10/11 + ficha técnica CIMA AEMPS"
 last_fact_checked: 2026-04-26
 nota_disponibilidad: "Inclisirán (Leqvio®) financiado SNS con visado en hipercolesterolemia primaria + ASCVD/HeFH con LDL-C ≥70 mg/dL pese a estatina máxima tolerada ± ezetimibe."

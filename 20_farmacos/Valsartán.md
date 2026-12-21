@@ -1,6 +1,6 @@
 ---
 aliases: [Valsartán, Diovan]
-tags: [farmaco, ARA2, cardio, hta]
+tags: [farmaco, ara2, cardio, hta]
 ---
 # Valsartán
 

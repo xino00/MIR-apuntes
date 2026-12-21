@@ -6,8 +6,8 @@ aliases:
 tags:
   - urgencias
   - cardio
-  - SCA
-  - TEP
+  - sca
+  - tep
   - diseccion_aortica
 description: "Dolor torácico en urgencias: triaje de las 6 causas mortales (SCA, TEP, SAA, taponamiento, neumotórax, rotura esofágica)"
 ---

@@ -44,6 +44,7 @@ description: "Índice farmacológico: fichas agrupadas por clase terapéutica"
 - [[Dabigatrán]]
 - [[Edoxabán]]
 - [[Rivaroxabán]]
+- [[Acenocumarol]]
 
 **Hipolipemiantes (AHA/ACC 2026)**
 - [[Atorvastatina]]

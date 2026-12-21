@@ -127,7 +127,3 @@ El eritema marginado del angioedema hereditario es plano y no pruriginoso; no co
 - [Resuscitation Council UK — anafilaxia: papel de antihistamínicos y corticoides](https://www.resus.org.uk/professional-library/faqs/faqs-anaphylaxis).
 - [CIMA — Berinert 500/1500 UI](https://cima.aemps.es/cima/dochtml/ft/70695/FT_70695.html).
 - [CIMA — icatibanto 30 mg, ficha técnica consultada](https://cima.aemps.es/cima/dochtml/ft/86480/FT_86480.html).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Angioedema histaminérgico y bradicinérgico|Angioedema histaminérgico y bradicinérgico]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

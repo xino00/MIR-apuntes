@@ -8,6 +8,7 @@ description: "Índice de psiquiatría: urgencias psiquiátricas, trastornos del 
 
 > [!danger] Urgencias Psiquiátricas
 > - [[Agitacion Psicomotriz en Urgencias|Agitación Psicomotriz en Urgencias]]
+> - [[Contención farmacologica]]
 > - [[Intento Autolitico - Valoracion y Manejo|Intento Autolítico - Valoración y Manejo]]
 > - [[Psicosis Aguda y Esquizofrenia]]
 > - [[Delirium Tremens y Abstinencia Alcoholica|Delirium Tremens y Abstinencia Alcohólica]]

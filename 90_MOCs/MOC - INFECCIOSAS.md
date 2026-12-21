@@ -82,6 +82,7 @@ description: "Índice de infecciosas: sepsis, PROA, antimicrobianos y resistenci
 ## Prevención y viajero
 
 - [[Profilaxis Postexposición Biológica]]
+- [[VACUNA TETANOS]]
 - [[Enfermedades del Viajero - Aproximación Práctica]]
 
 ---

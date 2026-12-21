@@ -1,3 +1,7 @@
+---
+tags: [heridas, infecciosas, trauma, urgencias]
+---
+
 # Vacuna frente a tétanos
 
 > [!info] Fuente y alcance

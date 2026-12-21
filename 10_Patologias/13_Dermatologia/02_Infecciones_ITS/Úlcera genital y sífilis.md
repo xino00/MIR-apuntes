@@ -149,7 +149,3 @@ last_fact_checked: 2026-08-02
 - *Actualización Dermatología 2025 - Recopilación*, cap. 16, PDF pp. 105–116 (fuente secundaria; tablas convertidas incompletas).
 - [CIMA — Benzetacil 2.400.000 UI](https://cima.aemps.es/cima/dochtml/ft/22295/FT_22295.html).
 - [CIMA — doxiciclina 100 mg](https://cima.aemps.es/cima/dochtml/ft/50404/FichaTecnica_50404.html), [valaciclovir](https://cima.aemps.es/cima/dochtml/ft/74716/FichaTecnica_74716.html) y [aciclovir](https://cima.aemps.es/cima/dochtml/ft/62488/FT_62488.html).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Úlcera genital y sífilis|Úlcera genital y sífilis]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

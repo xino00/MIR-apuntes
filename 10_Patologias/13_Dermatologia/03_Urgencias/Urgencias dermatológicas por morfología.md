@@ -260,7 +260,3 @@ La gravedad no la decide “lo llamativa” que sea la piel: la deciden **consta
 - [[Toxicodermias y dermatosis reactivas#Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica|Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica]]
 - [[Enfermedades ampollares]]
 - [[Toxicodermias y dermatosis reactivas]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 08 - Urgencias dermatológicas por morfología|Dermatología 08 - Urgencias dermatológicas por morfología]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

@@ -218,7 +218,3 @@ Confirmar la etiología y distinguirla de psoriasis, trauma o tumor antes de tra
 - [CIMA — fichas técnicas oficiales](https://cima.aemps.es/cima/publico/home.html).
 - [IARC — definición y diagnóstico diferencial de leucoplasia oral](https://publications.iarc.who.int/_publications/media/download/7038/ae14b2b88895aad61c95d5df73ad127934da7ac8.pdf).
 - [[Liquen plano]] · [[Dermatofitosis y onicomicosis]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 09 - Patología oral y ungueal|Dermatología 09 - Patología oral y ungueal]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

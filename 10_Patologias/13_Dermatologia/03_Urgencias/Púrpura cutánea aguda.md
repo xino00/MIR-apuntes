@@ -172,7 +172,3 @@ La ausencia inicial de exantema no excluye meningococo. Si la sospecha clínica 
 
 - [[EAS - 1. Sospecha Clínica y Manifestaciones Extraarticulares]]
 - [[Vasculitis - 2. Pequeño Vaso y ANCA]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Púrpura cutánea aguda|Púrpura cutánea aguda]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

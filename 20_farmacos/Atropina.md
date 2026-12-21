@@ -1,6 +1,6 @@
 ---
 aliases: [Atropina]
-tags: [farmaco, anticolinergico, urgencias, RCP]
+tags: [farmaco, anticolinergico, urgencias, rcp]
 ---
 # Atropina
 

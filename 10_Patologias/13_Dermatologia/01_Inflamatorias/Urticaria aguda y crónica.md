@@ -295,7 +295,3 @@ No mezclar varios H1 de forma empírica ni mantener corticoide sistémico cróni
 - [EAACI — guía de anafilaxia 2021, publicada en 2022](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-anaphylaxis-2021-update/).
 - [CIMA — cetirizina 10 mg, ficha técnica consultada](https://cima.aemps.es/cima/dochtml/ft/67862/FT_67862.html).
 - [CIMA — fichas técnicas oficiales](https://cima.aemps.es/cima/publico/home.html).
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 02 - Urticaria, angioedema y prurito|Dermatología 02 - Urticaria, angioedema y prurito]] · [[95_Apoyo/Archivo Dermatología/Originales/Original - Urticaria Aguda|Urticaria Aguda]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

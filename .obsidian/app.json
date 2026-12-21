@@ -1,6 +1,7 @@
 {
   "promptDelete": false,
   "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "assets",
   "userIgnoreFilters": [
     ".git/",
     ".claude/",

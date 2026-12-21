@@ -1,6 +1,6 @@
 ---
 aliases: [Metotrexato, MTX, Metoject, Methofar]
-tags: [farmaco, inmunosupresor, FAME, reuma, oncologia]
+tags: [farmaco, inmunosupresor, fame, reuma, oncologia]
 ---
 # Metotrexato (MTX)
 

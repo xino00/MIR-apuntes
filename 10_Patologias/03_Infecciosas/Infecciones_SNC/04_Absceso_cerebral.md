@@ -1,3 +1,7 @@
+---
+tags: [infecciosas, neuro, urgencias, patologia]
+---
+
 # ABSCESO CEREBRAL
 
 Navegación: [[MOC - INFECCIOSAS]] · [[MOC - NEUROLOGIA]]

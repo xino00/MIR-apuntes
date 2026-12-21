@@ -144,7 +144,7 @@ A. SOSPECHA DE APENDICITIS AGUDA
 B. SOSPECHA DE COLECISTITIS AGUDA
 - ANALGESIA: AINEs como primera línea (dexketoprofeno 50 mg IV o ketorolaco 30 mg IV). Reducen el dolor y la progresión de cólico biliar a colecistitis (NNT = 3). Opioides como rescate (nota: las guías americanas no comercializan metamizol; en España el metamizol tiene efecto antiespasmódico, por lo que muchos lo ponen antes que el ketorolaco).
 - DIETA ABSOLUTA + FLUIDOTERAPIA.
-- ANTIBIÓTICOS: ceftriaxona 2 g ± metronidazol 500 mg IV o amoxicilina-clavulánico 2 g/200 mg IV/8 h. Alternativa: piperacilina-tazobactam 4/0,5 g IV/6-8 h si sospecha de colecistitis grave o colangitis.
+- ANTIBIÓTICOS: ceftriaxona 2 g/24 h IV en monoterapia (añadir metronidazol 500 mg/8 h IV SOLO si fístula bilioentérica, anastomosis biliodigestiva, stent o CPRE previa). Alternativa si colecistitis grave, nosocomial o colangitis: piperacilina-tazobactam 4/0,5 g IV/6 h o meropenem 1 g IV/8 h. Precaución CIMA: no mezclar ni pasar ceftriaxona por la misma vía/Y que Ringer Lactato (Ca²⁺); lavar la línea con SSF 0,9% entre ambos o usar vías distintas.
 - ECOGRAFÍA ABDOMINAL URGENTE.
 - Interconsulta a Cirugía General con el dx: colecistectomía laparoscópica precoz (dentro de las primeras 72 h) es el tratamiento de elección. La cirugía precoz reduce complicaciones (11,8% vs. 34,4%), estancia hospitalaria y costes frente a la cirugía diferida. Tokyo Grado III (grave con disfunción orgánica): valorar colecistostomía percutánea como puente si el paciente no es candidato quirúrgico.
 - Si sospecha de colangitis aguda (tríada de Charcot): antibióticos de amplio espectro + drenaje biliar urgente (CPRE). Si péntada de Reynolds (confusión + hipotensión): soporte en UCI + drenaje biliar emergente.
@@ -152,7 +152,7 @@ B. SOSPECHA DE COLECISTITIS AGUDA
 C. SOSPECHA DE PANCREATITIS AGUDA
 Diagnóstico: ≥2 de 3 criterios (dolor abdominal típico + lipasa >3× LSN + hallazgos en imagen). BISAP ≥3: alto riesgo de fallo orgánico y necrosis. Considerar ingreso en UCI/semicríticos.
 - DIETA ABSOLUTA INICIALMENTE. Reiniciar dieta oral baja en grasa precozmente (en 24-48 h) si tolera y dolor controlado.
-- FLUIDOTERAPIA AGRESIVA PRECOZ (primeras 12-24 h): Ringer Lactato (preferido sobre SSF) a 5-10 mL/kg/h, ajustando a objetivos: FC <120, PAM 65-85 mmHg, diuresis >0,5 mL/kg/h, descenso de BUN. Evitar sobrehidratación tras las primeras 24-48 h (riesgo de complicaciones respiratorias y síndrome compartimental abdominal).
+- FLUIDOTERAPIA MODERADA GUIADA POR OBJETIVOS (WATERFALL / ACG 2024): Ringer Lactato (preferido sobre SSF); bolo de 10 mL/kg SOLO si hipovolemia (sin bolo si normovolémico), seguido de 1,5 mL/kg/h (rango 1-3 mL/kg/h), reevaluando cada 6-12 h según objetivos (FC <120, PAM 65-85 mmHg, diuresis >0,5 mL/kg/h, descenso de BUN). Evitar fluidoterapia agresiva y sobrehidratación (aumenta sobrecarga hídrica y complicaciones respiratorias sin mejorar mortalidad).
 - ANALGESIA: paracetamol IV (ahorrador de opioides) + opioides titulados (morfina 2-3 mg cada 15 min hasta rebajar dolor). No hay evidencia de que la morfina empeore la pancreatitis.
 - NO DAR ANTIBIÓTICOS PROFILÁCTICOS en pancreatitis aguda (no previenen necrosis infectada).
 - Si etiología biliar con colangitis asociada: CPRE urgente (<24 h).
@@ -227,6 +227,6 @@ H. CÓLICO RENAL
 
 🔑 El anciano con dolor abdominal es el paciente más peligroso de urgencias. Exploración anodina, leucocitos normales, y por dentro puede tener una isquemia mesentérica, un AAA roto o una perforación sellada. Umbral bajísimo para TC con contraste.
 
-🔑 Lipasa >3× LSN = pancreatitis. No pidas amilasa si puedes pedir lipasa (más sensible y específica). Y recuerda: la fluidoterapia agresiva con Ringer Lactato en las primeras 12-24 h es el pilar del tratamiento, no los antibióticos.
+🔑 Lipasa >3× LSN = pancreatitis. No pidas amilasa si puedes pedir lipasa (más sensible y específica). Y recuerda: la fluidoterapia moderada guiada por objetivos con Ringer Lactato (evitando sobrecarga) es el pilar del tratamiento, no los antibióticos.
 
 🔑 TC con contraste IV es ~30% más precisa que sin contraste para el dolor abdominal agudo. No la pidas sin contraste "por si acaso la creatinina" salvo que haya antecedente real de insuficiencia renal. El riesgo de no diagnosticar supera al riesgo del contraste.

@@ -1,6 +1,6 @@
 ---
 aliases: [Omalizumab, Xolair]
-tags: [farmaco, biologico, anti-IgE, neumo, alergologia]
+tags: [farmaco, biologico, anti-ige, neumo, alergologia]
 ---
 # Omalizumab
 

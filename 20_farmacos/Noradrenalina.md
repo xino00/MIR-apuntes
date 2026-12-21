@@ -20,7 +20,7 @@ Potente agonista directo de los receptores $\alpha$-1 y $\alpha$-2 adrenérgicos
 ## 3. Contraindicaciones y Precauciones
 
 - **Hipovolemia No Corregida:** Usar vasopresores sin haber optimizado el volumen sistólico previo (con fluidoterapia o sangre) empeora la isquemia tisular, excepto como medida extrema puente para salvar la vida ("salvavidas" inicial).
-- **Vía de Administración:** Obligatoriamente por **Vía Venosa Central**. Su extravasación periférica origina necrosis tisular extensa y severa (el antídoto local es la fentolamina).
+- **Vía de Administración:** De preferencia por **Vía Venosa Central (CVC)**; sin embargo, para **no retrasar el soporte vasopresor en shock séptico**, puede iniciarse de forma **precoz y transitoria por vía venosa periférica de buen calibre** (proximal a fosa antecubital, SSC 2026) con vigilancia horaria del punto de punción hasta canalizar CVC. Su extravasación origina necrosis tisular (antídoto local: fentolamina).
 - **Cardiológicas:** Precaución en isquemia mesentérica o periférica previa, y en trombosis vascular (empeorará la isquemia).
 
 ## 4. Reacciones Adversas (RAM) Frecuentes
@@ -30,8 +30,8 @@ Potente agonista directo de los receptores $\alpha$-1 y $\alpha$-2 adrenérgicos
 
 ## 5. Posología y Administración
 
-- **Vía de Administración:** EXCLUSIVAMENTE mediante bomba de perfusión continua por Vía Venosa Central (CVC). Dosis diluidas habitualmente en Suero Glucosado 5%.
-- **Dosis Inicial:** Infusión a 0.05 a 0.1 mcg/kg/min (o 2-10 mcg/min en bolo perfusional inicial titulable).
+- **Vía de Administración:** Siempre en **bomba de perfusión continua** (nunca en bolo), preferiblemente por CVC o de forma precoz/transitoria por vía periférica proximal de buen calibre (SSC 2026). Diluyente compatible CIMA: **Suero Glucosado 5%** (previene oxidación) o **SSF 0,9%**.
+- **Dosis Inicial:** Perfusión continua inicial de **0,05 a 0,1 µg/kg/min** (o 2–10 µg/min titulable; nunca en bolo).
 - **Mantenimiento y Titulación:** Titular la dosis progresivamente mirando la respuesta hemodinámica para alcanzar y mantener de manera estricta una **PAM mayor o igual a 65 mmHg**. Se pueden alcanzar dosis altísimas en sepsis refractaria (>1 mcg/kg/min).
 
 ## 🔗 Relacionados

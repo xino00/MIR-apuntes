@@ -250,7 +250,3 @@ No tratar una lesión «benigna» si el diagnóstico no es seguro. Pregunta siem
 - [NICE NG12 — reconocimiento y derivación de cáncer cutáneo](https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer#skin-cancers).
 - [NICE NG14 — evaluación del melanoma](https://www.nice.org.uk/guidance/ng14/chapter/recommendations).
 - [[Melanoma y cáncer cutáneo no melanoma]].
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 13 - Lesiones cutáneas benignas|Dermatología 13 - Lesiones cutáneas benignas]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

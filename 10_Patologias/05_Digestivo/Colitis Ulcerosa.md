@@ -64,7 +64,7 @@ last_fact_checked: 2026-04-21
   - Dipropionato de Beclometasona (Becloenema): 1 mg (1-2 aplicaciones)
 - + Mesalazina oral 3 g/d: dosis única para asegurar cumplimiento
 - Mesalazina VO 3 gr/d + Mesalazina tópica dosis única 4 semanas + Dipropionato de beclometasona (Clipper) 5-10 mg/d 4-8 semanas
-- En pacientes de riesgo añadir Omeprazol 20 mg/d + Calcio 1.000-1200/d + Vitamina D 400-800 mg/d
+- En pacientes de riesgo añadir Omeprazol 20 mg/d + Calcio 1.000-1.200 mg/día + Vitamina D 400-800 UI/día
 - En caso de fracaso, intolerancia o contraindicación: iniciar **Prednisona 1 mg/kg/d VO (máx 60 mg/d)**. Si tampoco responde en 1-2 semanas, ingresar para CTC IV.
 
 ### Brote Grave
@@ -108,7 +108,7 @@ last_fact_checked: 2026-04-21
 1. Reposición hidroelectrolítica adecuada
 2. Corticoides IV: Prednisona 1 mg/Kg/día o equivalente (máximo 60 mg/día)
 3. Omeprazol 20 mg VO media hora antes de desayuno
-4. Calcio (1000-1200 mg/día) y vitamina D (400-800 mg/día)
+4. Calcio (1.000-1.200 mg/día) y vitamina D (400-800 UI/día)
 5. Heparina a dosis profiláctica: Enoxaparina 40 mg/d (a todos los pacientes ingresados, incluso con sangrado activo)
    - Contraindicaciones: Sangrado con inestabilidad hemodinámica, plaquetopenia <30.000/mm3 y CrCL <30 mL/min (ajustar dosis)
 6. Antibioterapia: si fiebre elevada, hemograma séptico, signos de irritación peritoneal, sospecha de colitis infecciosa, megacolon tóxico o alto riesgo de perforación
@@ -170,7 +170,7 @@ Dipropionato de Beclometasona (Becloenema): 1mg (1-2 aplicaciones)
 
 Mesalazina VO 3gr/d + Mesalazina tópica dosis única 4 semanas
 + Dipropionato de beclometasona (Clipper) 5-10mg/d 4-8 semanas
-En pacientes de riesgo añadir Omeprazol 20mg/d + Calcio 1.000-1200/d + Vitamina D 400-800mg/d.
+En pacientes de riesgo añadir Omeprazol 20 mg/d + Calcio 1.000-1.200 mg/día + Vitamina D 400-800 UI/día.
 
 En caso de fracaso, intolerancia o contraindicación para estos tratamientos, iniciar Prednisona 1mg/kg/d VO (máx 60mg/d). Si tampoco responde en 1-2 semanas, ingresar para CTC IV.
 
@@ -218,7 +218,7 @@ SI NO LOS CUMPLEN: DERIVAR  A CONSULTAS DE EICI EN 24-72 h SIN CITA (8:00-13:30)
 1. Reposición hidroelectrolítica adecuada.
 2. Corticoides iv: Prednisona 1mg/Kg/día o equivalente (máximo 60 mg/día).
 3. Omeprazol 20 mg vo media hora antes de desayuno.
-4. Calcio (1000-1200 mg/día) y vitamina D (400-800 mg/día)
+4. Calcio (1.000-1.200 mg/día) y vitamina D (400-800 UI/día)
 5. Heparina a dosis profiláctica: Enoxaparina 40mg/d.
 - Se debe administrar a todos los pacientes ingresados por brote de EICI, incluso aunque exista sangrado.
 - Contraindicaciones: Sangrado con inestabilidad hemodinámica, plaquetopenia <30.000/mm3 y aclaramiento de creatinina (CrCL) <30 mL/min (ajustar dosis).

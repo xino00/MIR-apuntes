@@ -54,7 +54,7 @@ Marcar cada bloque como `aprobado`, `aprobado con cambios` o `rechazado`:
 - [ ] ITU-01 a ITU-11 — clasificación, selección, desescalada, IV→VO y duración.
 - [ ] ITS-01 a ITS-19 — muestras, pautas etiológicas, seguimiento, prevención y límite de la guía para EIP.
 - [ ] NAC-01 a NAC-05 — cuatro PICO ATS 2025 y contradicción empírica local.
-- [ ] COVID-01 a COVID-08 — estratificación, antivirales, regulación e inmunomodulación.
+- [x] COVID-01 a COVID-08 — estratificación, antivirales, regulación e inmunomodulación.
 
 ## Trazabilidad bibliográfica
 

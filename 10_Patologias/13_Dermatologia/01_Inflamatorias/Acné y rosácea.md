@@ -309,7 +309,3 @@ No extrapolar estas condiciones entre marcas, concentraciones o formulaciones; p
 - [CIMA — Oracea 40 mg de liberación modificada](https://cima.aemps.es/cima/dochtml/ft/73622/FT_73622.html).
 - [CIMA — Mirvaso 3 mg/g gel](https://cima.aemps.es/cima/dochtml/ft/113904003/FT_113904003.html).
 - *Manual de Diagnóstico y Terapéutica Médica*, Hospital Universitario 12 de Octubre, 2022, cap. 10, pp. 132–147: marco de exploración y urgencias dermatológicas; **no desarrolla el tratamiento ambulatorio de acné o rosácea**.
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Dermatología 03 - Acné y rosácea|Dermatología 03 - Acné y rosácea]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.

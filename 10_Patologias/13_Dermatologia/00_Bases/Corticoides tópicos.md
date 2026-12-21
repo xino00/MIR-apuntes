@@ -182,7 +182,3 @@ Estas pautas son **producto-específicas**, no equivalencias terapéuticas. Conf
 - [[Eritrodermia]]
 - [[Toxicodermias y dermatosis reactivas#DRESS|DRESS]]
 - [[Pénfigo y penfigoide]]
-
-> [!info]- Procedencia y revisión
-> Originales conservados: [[95_Apoyo/Archivo Dermatología/Originales/Original - Corticoides tópicos|Corticoides tópicos]].
-> [[95_Apoyo/Archivo Dermatología/Registro de reorganización Dermatología 2026-10-14|Registro y alcance de la revisión]]. El traslado no equivale a una revalidación clínica completa.
