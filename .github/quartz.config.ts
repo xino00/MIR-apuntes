@@ -31,6 +31,8 @@ const config: QuartzConfig = {
       "tmp",
       "README.md",
       "CLAUDE.md",
+      "AGENTS.md",
+      "kanvas.json",
       "quartz",
       "*.sh",
       "*.txt",

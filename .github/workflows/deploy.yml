@@ -56,7 +56,11 @@ jobs:
             --exclude="95_Apoyo" \
             --exclude="assets/adjuntos/Vacuna tetanos - referencia 2026-09-12.jpg" \
             --exclude=".agents" \
+            --exclude=".claude" \
             --exclude=".codex" \
+            --exclude="00_Inbox" \
+            --exclude="AGENTS.md" \
+            --exclude="kanvas.json" \
             --exclude=".env" \
             --exclude=".env.*" \
             --exclude="secrets" \

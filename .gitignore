@@ -16,12 +16,17 @@
 # System files
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Temporal files
 tmp/
 temp/
 *.tmp
+*.bak
 sync.log
+
+# Generated inbox HTML reports
+00_Inbox/*.html
 
 # Development
 .claude/
